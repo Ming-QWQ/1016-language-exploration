@@ -88,7 +88,7 @@ def visible_tangrams(img: np.ndarray) -> list:
 # ------------------------------------------------------------------ instruction noise
 class Instructions:
     def __init__(self, keys_npz: str, alpha: float | None, iso: bool, seed: int, mode: str = "calibrated",
-                 frac: float = 1.0):
+                 frac: float = 1.0, proj_dim: int = PROJ_DIM):
         z = np.load(keys_npz, allow_pickle=True)
         self.clean = z["clean_text_vecs"].astype(np.float64)
         self.images = z["image_vecs"].astype(np.float64)
@@ -106,8 +106,8 @@ class Instructions:
             self.scale = sc
         self.rng = np.random.default_rng(seed + 12345)
         d = self.clean.shape[1]
-        P = np.random.default_rng(2022).normal(size=(d, PROJ_DIM)) / np.sqrt(PROJ_DIM)
-        self.P = P  # fixed for every run, so all conditions share the projection
+        P = np.random.default_rng(2022).normal(size=(d, proj_dim)) / np.sqrt(proj_dim)
+        self.P = P  # ONE matrix for instruction text and key images, fixed across runs (--proj-dim sets its width)
 
     def project(self, v):
         return (np.asarray(v) @ self.P).astype(np.float32)
@@ -345,11 +345,12 @@ class TangramQNet(nn.Module):
     def __init__(self, key_proj: np.ndarray, n_actions=7, lang_table: np.ndarray | None = None, obj_color=False):
         super().__init__()
         self.obj_color = obj_color  # rooms layout: colour one-hot for balls / boxes (keys keep the CLIP vector)
-        tab = torch.zeros(len(COLOR_NAMES), PROJ_DIM)
+        pd = int(np.asarray(key_proj).shape[1])  # projection width (PROJ_DIM unless --proj-dim)
+        tab = torch.zeros(len(COLOR_NAMES), pd)
         for i in range(len(key_proj)):  # tangram i is drawn as COLOR_NAMES[i]; obs holds COLOR_TO_IDX of it
             tab[COLOR_TO_IDX[COLOR_NAMES[i]]] = torch.as_tensor(key_proj[i], dtype=torch.float32)
         self.register_buffer("key_tab", tab)       # colour index -> projected CLIP image vector
-        in_ch = 11 + 3 + PROJ_DIM + PROJ_DIM + (6 if obj_color else 0)  # object, state, key vector, instruction
+        in_ch = 11 + 3 + pd + pd + (6 if obj_color else 0)  # object, state, key vector, instruction
         self.conv = nn.Sequential(nn.Conv2d(in_ch, 64, 1), nn.ReLU(),   # per-cell matching first
                                   nn.Conv2d(64, 32, 2), nn.ReLU(), nn.MaxPool2d(2),
                                   nn.Conv2d(32, 64, 2), nn.ReLU(), nn.Flatten())
@@ -440,7 +441,7 @@ class TangramRQNet(TangramQNet):
 # ------------------------------------------------------------------ training
 def run(a):
     rdir = os.path.join(a.out, a.name or f"{a.agent}_a{'none' if a.alpha is None else a.alpha}"
-                        f"{'' if a.noise_frac == 1.0 else f'_f{a.noise_frac}'}{'_iso' if a.iso else ''}{'' if a.n_actions == 7 else f'_act{a.n_actions}'}{f'_kcS{a.room_size}R{a.rows}' if a.layout == 'corridor' else ''}{f'_rmS{a.room_size}R{a.rows}C{a.cols}D{a.distractors}' if a.layout == 'rooms' else ''}{f'_open{a.size}' if a.layout == 'open' and a.size != 6 else ''}{'_ctr' if a.center_events and AGENTS[a.agent][0] in LANG else ''}{f'_ls{a.state_scale:g}_ll{a.lambda_lang:g}' if a.agent == 'BE' and (a.state_scale, a.lambda_lang) != (0.5, 0.5) else ''}{'_dv' if a.desc_var else ''}{f'_w{a.int_norm_window}' if a.int_norm_window else ''}{'_sobs' if getattr(a, 'state_novelty', 'pos') == 'official' and a.agent in ('E', 'BE') else ''}{'_np' if getattr(a, 'no_pickup_event', False) and AGENTS[a.agent][0] in ('lang', 'eventid', 'lang+state') else ''}{f'_wp{a.wrong_penalty:g}' if getattr(a, 'wrong_penalty', None) is not None else ''}{'_lstm' if a.recurrent else ''}_seed{a.seed}")
+                        f"{'' if a.noise_frac == 1.0 else f'_f{a.noise_frac}'}{'_iso' if a.iso else ''}{'' if a.n_actions == 7 else f'_act{a.n_actions}'}{f'_kcS{a.room_size}R{a.rows}' if a.layout == 'corridor' else ''}{f'_rmS{a.room_size}R{a.rows}C{a.cols}D{a.distractors}' if a.layout == 'rooms' else ''}{f'_open{a.size}' if a.layout == 'open' and a.size != 6 else ''}{'_ctr' if a.center_events and AGENTS[a.agent][0] in LANG else ''}{f'_ls{a.state_scale:g}_ll{a.lambda_lang:g}' if a.agent == 'BE' and (a.state_scale, a.lambda_lang) != (0.5, 0.5) else ''}{'_dv' if a.desc_var else ''}{f'_w{a.int_norm_window}' if a.int_norm_window else ''}{'_sobs' if getattr(a, 'state_novelty', 'pos') == 'official' and a.agent in ('E', 'BE') else ''}{'_np' if getattr(a, 'no_pickup_event', False) and AGENTS[a.agent][0] in ('lang', 'eventid', 'lang+state') else ''}{f'_wp{a.wrong_penalty:g}' if getattr(a, 'wrong_penalty', None) is not None else ''}{f'_pd{a.proj_dim}' if getattr(a, 'proj_dim', PROJ_DIM) != PROJ_DIM else ''}{'_lstm' if a.recurrent else ''}_seed{a.seed}")
     if os.path.exists(os.path.join(rdir, "done")) and not a.force:
         print(f"{rdir} done, skipping")
         return
@@ -448,7 +449,7 @@ def run(a):
     torch.set_num_threads(1)
     torch.manual_seed(a.seed)
     rng = np.random.default_rng(a.seed)
-    ins = Instructions(a.keys, a.alpha, a.iso, a.seed, a.noise_mode, a.noise_frac)
+    ins = Instructions(a.keys, a.alpha, a.iso, a.seed, a.noise_mode, a.noise_frac, getattr(a, "proj_dim", PROJ_DIM))
     key_proj = ins.project(ins.images)
     env = make_env(a, len(ins.clean))
     intr, state = AGENTS[a.agent]
@@ -517,7 +518,7 @@ def run(a):
         json.dump(dict(vars(a), tangrams=[str(x) for x in ins.names]), f, indent=2)
 
     N = a.buffer
-    B = dict(img=np.zeros((N, 7, 7, 3), np.uint8), d=np.zeros(N, np.int64), ins=np.zeros((N, PROJ_DIM), np.float32),
+    B = dict(img=np.zeros((N, 7, 7, 3), np.uint8), d=np.zeros(N, np.int64), ins=np.zeros((N, key_proj.shape[1]), np.float32),
              a=np.zeros(N, np.int64), r=np.zeros(N, np.float32), nimg=np.zeros((N, 7, 7, 3), np.uint8),
              nd=np.zeros(N, np.int64), disc=np.zeros(N, np.float32))
     bi, full = 0, False
@@ -835,6 +836,8 @@ def run(a):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--keys", default="keyfeas_out/tangram/tangram_keys.npz")
+    ap.add_argument("--proj-dim", type=int, default=PROJ_DIM,
+                    help="width of the shared random projection for instruction text and key images (default 32)")
     ap.add_argument("--lang", default="keyfeas_out/tangram/tangram_lang.npz", help="from keyfeas/tangram_lang.py")
     ap.add_argument("--agent", default="A", choices=sorted(AGENTS))
     ap.add_argument("--beta", type=float, default=0.2, help="intrinsic reward weight (B, D, E2)")
