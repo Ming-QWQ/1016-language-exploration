@@ -43,7 +43,7 @@ MiniGrid 风格网格世界，钥匙是 KiloGram 七巧板图形（Ji et al. 202
 4. **每局评分用外在回报 `ext_return`**（评估 CSV 中的 `ext_return` 列，已包含扣分），不再只看成功率。
 5. 内在奖励按最近 20 局的平均值归一化（`--int-norm-window 20`），训练 1M 步，**每个条件 2 个种子**。
 
-启动命令见 `scripts/final_windows/*.bat`（复杂环境：2×2 房间 S7，6 个干扰物，240 步上限，4 个动作，LSTM）。结果跑完后再补到 `results/`。
+分工：Windows 跑 B、BE × 种子 0、1；Mac 跑 A、E（E 加 `--state-novelty official`）× 种子 0、1，参数相同。Windows 启动命令见 `scripts/final_windows/*.bat`（种子换成 1 即为另一个种子；复杂环境：2×2 房间 S7，6 个干扰物，240 步上限，4 个动作，LSTM）。结果跑完后再补到 `results/`。
 
 ## 上一版结果：复杂环境（单种子，seed 0，500k 步，旧代码）
 
