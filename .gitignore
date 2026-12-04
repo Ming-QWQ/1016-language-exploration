@@ -1,0 +1,28 @@
+# environments
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+# models, checkpoints, large data
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.b64
+ckpts/
+third_party/
+keyfeas_out/
+runs*/
+!results/**
+# per-step logs (large)
+train_episodes.csv
+*.log
+log_*.txt
+# backups
+*.bak*
+*_bak.py
+# secrets
+.env
+*.key
+credentials*.json

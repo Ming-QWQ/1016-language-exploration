@@ -1,0 +1,11 @@
+shapes: radial_frequency; candidates: 220; CLIP ViT-B/32 (OpenAI weights), image zero-shot
+easy (low H) mean H_total 1.523 (colour 0.215, shape 1.308)
+hard (high H) mean H_total 3.751 (colour 1.510, shape 2.241)
+all candidates H_total: min 1.361 median 2.545 max 4.539
+max possible: colour 2.398, shape 3.135
+mean pairwise colour distance (CIELAB dE76): easy 87.0 hard 48.4
+mean pairwise shape distance (1 - IoU): easy 0.258 hard 0.270
+Validation against human naming (Zettersten & Lupyan 2020):
+  colours: CLIP colour H high-nameability 0.348 vs low 0.975; Spearman(CLIP H, human Simpson) = -0.600 (negative = agrees with humans)
+easy keys: s1_yellow+rf_amp0.08 (H 1.36, yellow/blob); s2_red+rf_amp0.27 (H 1.42, red/heart); s1_purple+rf_amp0.00 (H 1.50, purple/circle); s2_brown+rf_amp0.16 (H 1.60, brown/heart); s1_red+rf_amp0.23 (H 1.62, red/heart); s1_brown+rf_amp0.19 (H 1.63, brown/heart)
+hard keys: s2_grey+rf_amp0.31 (H 4.54, white/heart); s2_lightgreen+rf_amp0.35 (H 4.34, white/heart); s2_yellowbrown+rf_amp0.27 (H 3.70, green/heart); s2_darkblue+rf_amp0.19 (H 3.60, blue/heart); s1_mustard+rf_amp0.12 (H 3.24, yellow/blob); s1_turquoise+rf_amp0.04 (H 3.08, green/oval)

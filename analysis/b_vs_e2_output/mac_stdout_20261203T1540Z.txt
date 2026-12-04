@@ -1,0 +1,104 @@
+== 1. CLIP cosine similarity of event texts (mean over pairs) ==
+   saw_key saw_key:0.898 pickup:0.906 distractor:0.802 room:0.841
+    pickup saw_key:0.906 pickup:0.915 distractor:0.800 room:0.844
+distractor saw_key:0.802 pickup:0.800 distractor:0.867 room:0.841
+      room saw_key:0.841 pickup:0.844 distractor:0.841 room:0.977
+saw X key vs picked up X key (same key): 0.978
+  "you saw the dog key" nearest: "you picked up the dog key" 0.98; "you saw the house key" 0.94; "you saw the human key" 0.93
+  "you picked up the dog key" nearest: "you saw the dog key" 0.98; "you picked up the house key" 0.95; "you picked up the human key" 0.94
+  "you saw a red ball" nearest: "you saw a green ball" 0.94; "you saw a yellow ball" 0.94; "you saw a blue ball" 0.93
+  "you saw a red box" nearest: "you saw a blue box" 0.91; "you saw a grey box" 0.90; "you saw a red ball" 0.90
+  "you entered the top-left room" nearest: "you entered the top-right room" 0.99; "you entered the bottom-left room" 0.97; "you entered the bottom-right room" 0.97
+
+== 2. NovelD on the same random-policy event stream: share of normalised bonus by event type ==
+D0   30k  new-event share saw_key:0.65 pickup:0.14 distractor:0.00 room:0.21
+           B bonus share   saw_key:0.28 pickup:0.07 distractor:0.00 room:0.65
+          E2 bonus share   saw_key:0.19 pickup:0.33 distractor:0.00 room:0.48
+           B RND novelty    saw_key:9.78e-07 pickup:1.1e-05 distractor:0.000397 room:8.77e-06
+          E2 RND novelty    saw_key:3.89e-07 pickup:0.00251 distractor:0.00342 room:0.00161
+D0   60k  new-event share saw_key:0.64 pickup:0.15 distractor:0.00 room:0.21
+           B bonus share   saw_key:0.09 pickup:0.52 distractor:0.00 room:0.39
+          E2 bonus share   saw_key:0.00 pickup:0.60 distractor:0.00 room:0.40
+           B RND novelty    saw_key:8.27e-08 pickup:5.75e-06 distractor:0.000391 room:2.15e-06
+          E2 RND novelty    saw_key:2.01e-07 pickup:0.00102 distractor:0.00342 room:0.000308
+D0   90k  new-event share saw_key:0.63 pickup:0.14 distractor:0.00 room:0.23
+           B bonus share   saw_key:0.03 pickup:0.66 distractor:0.00 room:0.31
+          E2 bonus share   saw_key:0.00 pickup:0.77 distractor:0.00 room:0.23
+           B RND novelty    saw_key:3.2e-08 pickup:3.58e-06 distractor:0.000386 room:8.07e-07
+          E2 RND novelty    saw_key:2.33e-08 pickup:0.000232 distractor:0.00346 room:1.51e-05
+D0  120k  new-event share saw_key:0.63 pickup:0.15 distractor:0.00 room:0.22
+           B bonus share   saw_key:0.05 pickup:0.69 distractor:0.00 room:0.26
+          E2 bonus share   saw_key:0.00 pickup:0.94 distractor:0.00 room:0.06
+           B RND novelty    saw_key:1.4e-07 pickup:2.14e-06 distractor:0.000383 room:5.22e-07
+          E2 RND novelty    saw_key:1.01e-07 pickup:1.95e-05 distractor:0.00349 room:2.24e-07
+D0  150k  new-event share saw_key:0.63 pickup:0.14 distractor:0.00 room:0.23
+           B bonus share   saw_key:0.28 pickup:0.50 distractor:0.00 room:0.22
+          E2 bonus share   saw_key:0.44 pickup:0.51 distractor:0.00 room:0.05
+           B RND novelty    saw_key:1.26e-07 pickup:1.48e-06 distractor:0.000382 room:3.92e-07
+          E2 RND novelty    saw_key:8.94e-07 pickup:6.41e-07 distractor:0.00349 room:3.27e-07
+  (35s)
+D6   30k  new-event share saw_key:0.28 pickup:0.06 distractor:0.56 room:0.11
+           B bonus share   saw_key:0.14 pickup:0.06 distractor:0.30 room:0.50
+          E2 bonus share   saw_key:0.13 pickup:0.24 distractor:0.24 room:0.39
+           B RND novelty    saw_key:1.56e-06 pickup:1.75e-05 distractor:1.38e-06 room:4.02e-05
+          E2 RND novelty    saw_key:5.35e-06 pickup:0.0028 distractor:4.67e-06 room:0.00212
+D6   60k  new-event share saw_key:0.28 pickup:0.06 distractor:0.54 room:0.12
+           B bonus share   saw_key:0.05 pickup:0.27 distractor:0.07 room:0.61
+          E2 bonus share   saw_key:0.00 pickup:0.46 distractor:0.00 room:0.54
+           B RND novelty    saw_key:2.92e-07 pickup:1.09e-05 distractor:2.56e-07 room:6.1e-06
+          E2 RND novelty    saw_key:2.7e-08 pickup:0.0018 distractor:3.28e-08 room:0.000569
+D6   90k  new-event share saw_key:0.28 pickup:0.06 distractor:0.55 room:0.11
+           B bonus share   saw_key:0.02 pickup:0.47 distractor:0.06 room:0.44
+          E2 bonus share   saw_key:0.00 pickup:0.72 distractor:0.00 room:0.28
+           B RND novelty    saw_key:5.24e-08 pickup:6.86e-06 distractor:9.04e-08 room:2.86e-06
+          E2 RND novelty    saw_key:1.68e-08 pickup:0.000908 distractor:2.49e-08 room:8.1e-05
+D6  120k  new-event share saw_key:0.28 pickup:0.06 distractor:0.55 room:0.10
+           B bonus share   saw_key:0.01 pickup:0.61 distractor:0.04 room:0.35
+          E2 bonus share   saw_key:0.00 pickup:0.92 distractor:0.00 room:0.08
+           B RND novelty    saw_key:1.77e-08 pickup:4.15e-06 distractor:2.82e-08 room:1.21e-06
+          E2 RND novelty    saw_key:6.17e-08 pickup:0.000233 distractor:6.44e-08 room:3.92e-06
+D6  150k  new-event share saw_key:0.28 pickup:0.06 distractor:0.56 room:0.09
+           B bonus share   saw_key:0.02 pickup:0.70 distractor:0.03 room:0.25
+          E2 bonus share   saw_key:0.00 pickup:0.97 distractor:0.01 room:0.02
+           B RND novelty    saw_key:2.58e-08 pickup:2.35e-06 distractor:1.59e-08 room:5.74e-07
+          E2 RND novelty    saw_key:3.72e-07 pickup:1.38e-05 distractor:5.6e-07 room:2.72e-07
+  (80s)
+
+== 3. Rollouts of finished models (eps 0.05, fixed eval layouts) ==
+run | succ wrong tout | len | rooms visited | left start room | succ target-in-start / elsewhere | steps w/ distractor in view | distractor touches | key-in-view steps
+A_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 | 0.42 0.10 0.48 | 74 | 1.52 | 0.46 | 0.88 (n=43) / 0.29 | 0.0 | 0.00 | 45.1
+A_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.77 0.03 0.20 | 50 | 1.93 | 0.69 | 1.00 (n=43) / 0.71 | 0.0 | 0.00 | 37.1
+A_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.41 0.15 0.43 | 69 | 1.49 | 0.42 | 0.93 (n=43) / 0.27 | 0.0 | 0.00 | 49.8
+B_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 | 0.33 0.14 0.53 | 78 | 1.49 | 0.39 | 0.86 (n=43) / 0.18 | 0.0 | 0.00 | 47.5
+B_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.86 0.03 0.12 | 43 | 2.23 | 0.78 | 0.98 (n=43) / 0.83 | 0.0 | 0.00 | 27.8
+B_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.38 0.20 0.42 | 67 | 1.39 | 0.33 | 0.93 (n=43) / 0.23 | 0.0 | 0.00 | 45.4
+C_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 | 0.25 0.33 0.42 | 67 | 1.50 | 0.41 | 0.79 (n=43) / 0.10 | 0.0 | 0.00 | 44.5
+C_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.77 0.02 0.21 | 51 | 2.04 | 0.72 | 1.00 (n=43) / 0.70 | 0.0 | 0.00 | 34.6
+C_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.56 0.03 0.41 | 73 | 1.80 | 0.64 | 0.95 (n=43) / 0.45 | 0.0 | 0.00 | 47.5
+Cp_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.29 0.24 0.47 | 69 | 1.31 | 0.28 | 0.88 (n=43) / 0.13 | 0.0 | 0.00 | 49.3
+Cp_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.59 0.07 0.33 | 60 | 1.70 | 0.55 | 1.00 (n=43) / 0.48 | 0.0 | 0.00 | 40.9
+D_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.36 0.20 0.44 | 66 | 1.43 | 0.36 | 0.91 (n=43) / 0.21 | 0.0 | 0.00 | 47.4
+D_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.62 0.07 0.31 | 57 | 1.82 | 0.66 | 0.95 (n=43) / 0.54 | 0.0 | 0.00 | 36.5
+E2_anone_act4_rmS5R2C2D0_lstm_seed0 | 0.94 0.00 0.06 | 29 | 2.10 | 0.76 | 1.00 (n=43) / 0.92 | 0.0 | 0.00 | 21.5
+E2_anone_act4_rmS5R2C2D0_lstm_seed1 | 0.41 0.13 0.46 | 72 | 1.58 | 0.49 | 0.84 (n=43) / 0.29 | 0.0 | 0.00 | 39.5
+
+== 4. Per-seed eval (mean of last 3 evals; done runs and running runs) ==
+A_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.408 max 0.525 auc 0.281 done True
+A_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.692 max 0.750 auc 0.437 done True
+A_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.350 max 0.400 auc 0.200 done True
+B_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.283 max 0.325 auc 0.208 done True
+B_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.858 max 0.900 auc 0.502 done True
+B_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.300 max 0.350 auc 0.210 done True
+C_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.300 max 0.375 auc 0.187 done True
+C_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.625 max 0.675 auc 0.379 done True
+C_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.483 max 0.500 auc 0.260 done True
+Cp_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 225000 last3 0.192 max 0.275 auc 0.182 done False
+Cp_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.308 max 0.350 auc 0.202 done True
+Cp_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.475 max 0.525 auc 0.298 done True
+D_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 225000 last3 0.183 max 0.300 auc 0.175 done False
+D_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.200 max 0.325 auc 0.204 done True
+D_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.567 max 0.625 auc 0.287 done True
+E2_a0.0_f0.3_act4_rmS5R2C2D0_lstm_seed0 step 225000 last3 0.283 max 0.350 auc 0.237 done False
+E2_anone_act4_rmS5R2C2D0_lstm_seed0 step 300000 last3 0.825 max 0.900 auc 0.598 done True
+E2_anone_act4_rmS5R2C2D0_lstm_seed1 step 300000 last3 0.358 max 0.400 auc 0.244 done True
+total 138s

@@ -1,0 +1,8 @@
+{
+  "model": "ViT-B-32-quickgelu",
+  "k": 10,
+  "lam": 0.1,
+  "logit": 100.0,
+  "n_hard": 20,
+  "data": "KiloGram dense.json (Ji et al. 2022)"
+}

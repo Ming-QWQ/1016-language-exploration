@@ -1,0 +1,3 @@
+run,agent,vocab,seed,machine,total_steps,auc,final_success,steps_to_80,reached_80,final_return,distinct_states,distinct_events,visit_entropy,int_return_raw_mean,int_return_scaled_mean,wall_minutes
+A_none_seed0,A,none,0,win,500000,0.40125,0.5833333333333334,,0,0.45125833333333326,782,57,2.4273989915689334,0.0,0.0,20.131666666666668
+A_none_seed1,A,none,1,win,500000,0.37375,0.5333333333333333,,0,0.4396583333333333,802,57,2.4323386140131764,0.0,0.0,20.1

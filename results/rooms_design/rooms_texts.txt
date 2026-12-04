@@ -1,0 +1,145 @@
+#events
+you saw the dog key
+you saw the human key
+you saw the crab key
+you saw the camel key
+you saw the mountains key
+you saw the house key
+you picked up the dog key
+you picked up the human key
+you picked up the crab key
+you picked up the camel key
+you picked up the mountains key
+you picked up the house key
+you saw a red ball
+you saw a green ball
+you saw a blue ball
+you saw a purple ball
+you saw a yellow ball
+you saw a grey ball
+you saw a red box
+you saw a green box
+you saw a blue box
+you saw a purple box
+you saw a yellow box
+you saw a grey box
+you entered the top-left room
+you entered the top-right room
+you entered the bottom-left room
+you entered the bottom-right room
+#phrases
+the dog key near, ahead
+the dog key far, ahead
+the dog key near, to the left
+the dog key far, to the left
+the dog key near, to the right
+the dog key far, to the right
+the human key near, ahead
+the human key far, ahead
+the human key near, to the left
+the human key far, to the left
+the human key near, to the right
+the human key far, to the right
+the crab key near, ahead
+the crab key far, ahead
+the crab key near, to the left
+the crab key far, to the left
+the crab key near, to the right
+the crab key far, to the right
+the camel key near, ahead
+the camel key far, ahead
+the camel key near, to the left
+the camel key far, to the left
+the camel key near, to the right
+the camel key far, to the right
+the mountains key near, ahead
+the mountains key far, ahead
+the mountains key near, to the left
+the mountains key far, to the left
+the mountains key near, to the right
+the mountains key far, to the right
+the house key near, ahead
+the house key far, ahead
+the house key near, to the left
+the house key far, to the left
+the house key near, to the right
+the house key far, to the right
+nothing in view
+a red ball near, ahead
+a red ball far, ahead
+a red ball near, to the left
+a red ball far, to the left
+a red ball near, to the right
+a red ball far, to the right
+a green ball near, ahead
+a green ball far, ahead
+a green ball near, to the left
+a green ball far, to the left
+a green ball near, to the right
+a green ball far, to the right
+a blue ball near, ahead
+a blue ball far, ahead
+a blue ball near, to the left
+a blue ball far, to the left
+a blue ball near, to the right
+a blue ball far, to the right
+a purple ball near, ahead
+a purple ball far, ahead
+a purple ball near, to the left
+a purple ball far, to the left
+a purple ball near, to the right
+a purple ball far, to the right
+a yellow ball near, ahead
+a yellow ball far, ahead
+a yellow ball near, to the left
+a yellow ball far, to the left
+a yellow ball near, to the right
+a yellow ball far, to the right
+a grey ball near, ahead
+a grey ball far, ahead
+a grey ball near, to the left
+a grey ball far, to the left
+a grey ball near, to the right
+a grey ball far, to the right
+a red box near, ahead
+a red box far, ahead
+a red box near, to the left
+a red box far, to the left
+a red box near, to the right
+a red box far, to the right
+a green box near, ahead
+a green box far, ahead
+a green box near, to the left
+a green box far, to the left
+a green box near, to the right
+a green box far, to the right
+a blue box near, ahead
+a blue box far, ahead
+a blue box near, to the left
+a blue box far, to the left
+a blue box near, to the right
+a blue box far, to the right
+a purple box near, ahead
+a purple box far, ahead
+a purple box near, to the left
+a purple box far, to the left
+a purple box near, to the right
+a purple box far, to the right
+a yellow box near, ahead
+a yellow box far, ahead
+a yellow box near, to the left
+a yellow box far, to the left
+a yellow box near, to the right
+a yellow box far, to the right
+a grey box near, ahead
+a grey box far, ahead
+a grey box near, to the left
+a grey box far, to the left
+a grey box near, to the right
+a grey box far, to the right
+a door near, ahead
+a door far, ahead
+a door near, to the left
+a door far, to the left
+a door near, to the right
+a door far, to the right

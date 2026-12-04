@@ -1,0 +1,35 @@
+{
+  "agent": "E2",
+  "alpha": null,
+  "noise_frac": 1.0,
+  "iso": false,
+  "noise_mode": "calibrated",
+  "seed": 0,
+  "total_steps": 300000,
+  "episodes": 4079,
+  "wall_sec": 21367.1,
+  "final_eval": {
+    "global_step": 300000.0,
+    "success": 0.775,
+    "wrong": 0.025,
+    "timeout": 0.19999999999999998,
+    "length": 45.0,
+    "ext_return": 0.61825,
+    "success_2keys": 0.76,
+    "success_3keys": 0.8
+  },
+  "last5_eval": {
+    "success": 0.5999999999999999,
+    "wrong": 0.05500000000000001,
+    "timeout": 0.34500000000000003,
+    "length": 59.35,
+    "ext_return": 0.47411250000000005,
+    "success_2keys": 0.5519999999999999,
+    "success_3keys": 0.68
+  },
+  "train_last1000": {
+    "success": 0.571,
+    "length": 63.884,
+    "ext_return": 0.4272175
+  }
+}
