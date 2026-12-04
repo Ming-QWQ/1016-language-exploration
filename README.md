@@ -33,7 +33,19 @@ MiniGrid 风格网格世界，钥匙是 KiloGram 七巧板图形（Ji et al. 202
 
 内在奖励 β=0.2，按每回合平均归一化（`--int-norm episode`），只在训练时加。描述难度操纵：在指令 CLIP 向量上加按 KiloGram 人类描述协方差拟合的高斯噪声（`--alpha`、`--noise-frac`）。
 
-## 当前结果：复杂环境（单种子，seed 0，500k 步）
+## 正式运行版本（2026-12-04，`final`）
+
+这是正式实验使用的代码版本，以 Windows 上正在运行的文件为准（SHA-256：`langexp/tangram.py` `1d4f46a1…9caa`，`langexp/intrinsic.py` `d0813cc8…e295`）。相对上一版的改动：
+
+1. **状态新颖度改用 NovelD 官方做法**（`--state-novelty official`，用于 E、BE）：7×7 局部观测 → 固定随机卷积编码器 → RND，L2 新颖度，按整张地图做本局首次访问（参照 tianjunz/NovelD 官方代码）。旧的 (x, y, 朝向) one-hot 版本仍可用 `--state-novelty pos`。
+2. **语言 NovelD 去掉“拾取钥匙”事件**（`--no-pickup-event`，用于 B、BE）：只保留“看到”和“进入房间”类事件，避免语言奖励直接奖励拾取动作。
+3. **捡错钥匙扣 0.1 分但不结束回合**（`--wrong-penalty 0.1`）：钥匙放回原处，回合继续。
+4. **每局评分用外在回报 `ext_return`**（评估 CSV 中的 `ext_return` 列，已包含扣分），不再只看成功率。
+5. 内在奖励按最近 20 局的平均值归一化（`--int-norm-window 20`），训练 1M 步，**每个条件 2 个种子**。
+
+启动命令见 `scripts/final_windows/*.bat`（复杂环境：2×2 房间 S7，6 个干扰物，240 步上限，4 个动作，LSTM）。结果跑完后再补到 `results/`。
+
+## 上一版结果：复杂环境（单种子，seed 0，500k 步，旧代码）
 
 ![complex](results/figures/runs_tangram_complex.png)
 

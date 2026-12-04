@@ -306,13 +306,23 @@ def _key_step(self, action):
         self.carrying.cur_pos = (fx, fy)
         self.carrying = None
         obs = self.gen_obs()
+    info["success"] = False
     if action == self.actions.pickup and before is None and self.carrying is not None:
         got = COLOR_NAMES.index(self.carrying.color)
-        term = True
+        pen = getattr(self, "wrong_penalty", None)
         if got == self.target:
-            r = self._reward()
-        else:
+            term = True
+            r, info["success"] = self._reward(), True
+        elif pen is None:  # old rule: a wrong key ends the episode with 0
+            term = True
             r, info["wrong"] = 0.0, True
+        else:  # --wrong-penalty: -pen, key back where it was, episode goes on
+            fx, fy = self.front_pos
+            self.grid.set(fx, fy, self.carrying)
+            self.carrying.cur_pos = (fx, fy)
+            self.carrying = None
+            obs = self.gen_obs()
+            r, info["wrong"] = -float(pen), True
     return obs, r, term, trunc, info
 
 
@@ -323,7 +333,10 @@ def make_env(a, n):
     if a.layout == "corridor":
         return TangramCorridorEnv(n, a.room_size, a.rows, a.min_keys, a.max_keys, a.max_steps)
     if a.layout == "rooms":
-        return TangramRoomsEnv(n, a.room_size, a.rows, a.cols, a.min_keys, a.max_keys, a.max_steps, a.distractors)
+        e = TangramRoomsEnv(n, a.room_size, a.rows, a.cols, a.min_keys, a.max_keys, a.max_steps, a.distractors)
+        e.wrong_penalty = getattr(a, "wrong_penalty", None)
+        return e
+    assert getattr(a, "wrong_penalty", None) is None, "--wrong-penalty is implemented for --layout rooms only"
     return TangramKeyEnv(n, a.size, a.min_keys, a.max_keys, a.max_steps)
 
 
@@ -427,7 +440,7 @@ class TangramRQNet(TangramQNet):
 # ------------------------------------------------------------------ training
 def run(a):
     rdir = os.path.join(a.out, a.name or f"{a.agent}_a{'none' if a.alpha is None else a.alpha}"
-                        f"{'' if a.noise_frac == 1.0 else f'_f{a.noise_frac}'}{'_iso' if a.iso else ''}{'' if a.n_actions == 7 else f'_act{a.n_actions}'}{f'_kcS{a.room_size}R{a.rows}' if a.layout == 'corridor' else ''}{f'_rmS{a.room_size}R{a.rows}C{a.cols}D{a.distractors}' if a.layout == 'rooms' else ''}{f'_open{a.size}' if a.layout == 'open' and a.size != 6 else ''}{'_ctr' if a.center_events and AGENTS[a.agent][0] in LANG else ''}{f'_ls{a.state_scale:g}_ll{a.lambda_lang:g}' if a.agent == 'BE' and (a.state_scale, a.lambda_lang) != (0.5, 0.5) else ''}{'_dv' if a.desc_var else ''}{'_lstm' if a.recurrent else ''}_seed{a.seed}")
+                        f"{'' if a.noise_frac == 1.0 else f'_f{a.noise_frac}'}{'_iso' if a.iso else ''}{'' if a.n_actions == 7 else f'_act{a.n_actions}'}{f'_kcS{a.room_size}R{a.rows}' if a.layout == 'corridor' else ''}{f'_rmS{a.room_size}R{a.rows}C{a.cols}D{a.distractors}' if a.layout == 'rooms' else ''}{f'_open{a.size}' if a.layout == 'open' and a.size != 6 else ''}{'_ctr' if a.center_events and AGENTS[a.agent][0] in LANG else ''}{f'_ls{a.state_scale:g}_ll{a.lambda_lang:g}' if a.agent == 'BE' and (a.state_scale, a.lambda_lang) != (0.5, 0.5) else ''}{'_dv' if a.desc_var else ''}{f'_w{a.int_norm_window}' if a.int_norm_window else ''}{'_sobs' if getattr(a, 'state_novelty', 'pos') == 'official' and a.agent in ('E', 'BE') else ''}{'_np' if getattr(a, 'no_pickup_event', False) and AGENTS[a.agent][0] in ('lang', 'eventid', 'lang+state') else ''}{f'_wp{a.wrong_penalty:g}' if getattr(a, 'wrong_penalty', None) is not None else ''}{'_lstm' if a.recurrent else ''}_seed{a.seed}")
     if os.path.exists(os.path.join(rdir, "done")) and not a.force:
         print(f"{rdir} done, skipping")
         return
@@ -462,14 +475,29 @@ def run(a):
         elif state == "random":  # C': one fixed random unit vector per phrase
             r = np.random.default_rng(777).normal(size=L["phrase_vecs"].shape)
             lang_table = (r / np.linalg.norm(r, axis=1, keepdims=True)).astype(np.float32)
-    if intr in ("lang", "eventid", "state"):
+    official = getattr(a, "state_novelty", "pos") == "official"
+    from .intrinsic import NovelDObs, full_obs_key
+    if intr == "state" and official:
+        noveld = NovelDObs(a.alpha_noveld, 1e-4, 16, clip=10.0, seed=a.seed + 1, max_steps=a.max_steps,
+                           window=a.int_norm_window)
+    elif intr in ("lang", "eventid", "state"):
         from .intrinsic import NovelD
         noveld = NovelD(ev_vecs.shape[1], a.alpha_noveld, 1e-4, 16, clip=10.0, seed=a.seed + 1,
-                        norm="episode", max_steps=a.max_steps)
+                        norm="episode", max_steps=a.max_steps, window=a.int_norm_window)
     if both:
         st_vecs = np.eye(env.width * env.height * 4, dtype=np.float32)
-        noveld_s = NovelD(st_vecs.shape[1], a.alpha_noveld, 1e-4, 16, clip=10.0, seed=a.seed + 3,
-                          norm="episode", max_steps=a.max_steps)
+        if official:
+            noveld_s = NovelDObs(a.alpha_noveld, 1e-4, 16, clip=10.0, seed=a.seed + 3, max_steps=a.max_steps,
+                                 window=a.int_norm_window)
+        else:
+            from .intrinsic import NovelD
+            noveld_s = NovelD(st_vecs.shape[1], a.alpha_noveld, 1e-4, 16, clip=10.0, seed=a.seed + 3,
+                              norm="episode", max_steps=a.max_steps, window=a.int_norm_window)
+    state_nd = noveld if (intr == "state" and official) else (noveld_s if official else None)
+
+    def start_state_nd(ob):  # official NovelD: first observation of the episode is counted and sets N_prev
+        if state_nd is not None:
+            state_nd.start_episode(full_obs_key(env), ob["image"])
     drng = np.random.default_rng(a.seed + 2)
     emap = None
 
@@ -516,6 +544,8 @@ def run(a):
             qv, hc2 = net.step(torch.as_tensor(o[0][None]), torch.tensor([o[1]]), torch.as_tensor(iv[None]), hc)
         return int(qv.argmax(1)), hc2
 
+    wp_mode = getattr(a, "wrong_penalty", None) is not None
+
     def evaluate(step):
         e = make_env(a, len(ins.clean))
         erng = np.random.default_rng(10_000 + a.seed)
@@ -524,7 +554,7 @@ def run(a):
             obs, _ = e.reset(seed=1_000_000 + k)
             iv = ins.sample(e.target, erng)
             o, done, ret, info = (obs["image"], obs["direction"]), False, 0.0, {}
-            n = 0
+            n, nw = 0, 0
             ehc = q.zero_state(1) if a.recurrent else None
             while not done:
                 if a.recurrent:
@@ -534,16 +564,23 @@ def run(a):
                 act = int(erng.integers(a.n_actions)) if erng.random() < 0.05 else (g if g is not None else greedy(o, iv))
                 obs, r, term, trunc, info = e.step(act)
                 o, ret, n, done = (obs["image"], obs["direction"]), ret + r, n + 1, term or trunc
-            res.append((ret > 0, info.get("wrong", False), n, len(e.placed), ret))
+                nw += int(info.get("wrong", False))
+            succ = info["success"] if "success" in info else ret > 0
+            res.append((succ, nw > 0, n, len(e.placed), ret, nw))
         res = np.array(res, dtype=float)
-        return dict(global_step=step, success=res[:, 0].mean(), wrong=res[:, 1].mean(),
-                    timeout=1 - res[:, 0].mean() - res[:, 1].mean(), length=res[:, 2].mean(), ext_return=res[:, 4].mean(),
+        extra = dict(wrong_picks=res[:, 5].mean()) if wp_mode else {}
+        return dict(global_step=step, success=res[:, 0].mean(), wrong=res[:, 1].mean(), **extra,
+                    timeout=1 - res[:, 0].mean() - (0 if wp_mode else res[:, 1].mean()), length=res[:, 2].mean(), ext_return=res[:, 4].mean(),
                     success_2keys=res[res[:, 3] == 2, 0].mean() if (res[:, 3] == 2).any() else np.nan,
                     success_3keys=res[res[:, 3] == 3, 0].mean() if (res[:, 3] == 3).any() else np.nan)
 
     EV_COLS = ["global_step", "success", "wrong", "timeout", "length", "ext_return", "success_2keys", "success_3keys"]
+    if wp_mode:  # wrong = share of episodes with >= 1 wrong pick; wrong_picks = mean count; timeout = 1 - success
+        EV_COLS.insert(3, "wrong_picks")
     EP_COLS = ["global_step", "episode", "success", "wrong", "length", "n_keys", "target", "epsilon",
                "ext_return", "int_return"]
+    if wp_mode:
+        EP_COLS.insert(4, "wrong_picks")
     ckpt_path = os.path.join(rdir, "ckpt.pt")
     ck = None
     if a.ckpt_every > 0 and not a.no_resume and os.path.exists(ckpt_path):
@@ -553,7 +590,7 @@ def run(a):
     obs, _ = env.reset(seed=a.seed)
     cur_room = room_of(env) if a.layout == "rooms" else -1
     hc = q.zero_state(1) if a.recurrent else None
-    nq, ep, ep_len, ep_int, ep_ext = deque(), 0, 0, 0.0, 0.0
+    nq, ep, ep_len, ep_int, ep_ext, ep_wrong = deque(), 0, 0, 0.0, 0.0, 0
     evals, tail = [], deque(maxlen=1000)
     if ck is None:
         start = 1
@@ -569,6 +606,7 @@ def run(a):
             noveld.reset_episode()
         if noveld_s is not None:
             noveld_s.reset_episode()
+        start_state_nd(obs)
         emap = sample_descs()
         t0 = time.time()
         evals.append(evaluate(0))
@@ -607,6 +645,7 @@ def run(a):
             noveld.reset_episode()
         if noveld_s is not None:
             noveld_s.reset_episode()
+        start_state_nd(obs)
         drng = np.random.default_rng(a.seed + 2 + start)
         emap = sample_descs()
         iv = ins.sample(env.target)
@@ -676,16 +715,20 @@ def run(a):
         act = int(rng.integers(a.n_actions)) if rng.random() < eps else (g if g is not None else greedy(o, iv))
         carried_before = env.carrying
         obs, r, term, trunc, info = env.step(act)
+        ep_wrong += int(info.get("wrong", False))
         no = (obs["image"], obs["direction"])
         r_int = 0.0
         if noveld is not None and intr == "state":
-            evs = [int((env.agent_pos[0] * env.height + env.agent_pos[1]) * 4 + env.agent_dir)]
-            _, norm = noveld.step(evs, ev_vecs[evs])
+            if official:
+                _, norm = noveld.step([full_obs_key(env)], obs["image"][None])
+            else:
+                evs = [int((env.agent_pos[0] * env.height + env.agent_pos[1]) * 4 + env.agent_dir)]
+                _, norm = noveld.step(evs, ev_vecs[evs])
             r_int = a.beta * norm
             ep_int += r_int
         elif noveld is not None:
             evs = list(visible_tangrams(obs["image"]))
-            if carried_before is None and env.carrying is not None:
+            if carried_before is None and env.carrying is not None and not getattr(a, "no_pickup_event", False):
                 evs.append(N_TANGRAMS + COLOR_NAMES.index(env.carrying.color))
             if a.layout == "rooms":
                 evs += visible_distractors(obs["image"])
@@ -698,8 +741,11 @@ def run(a):
             _, norm = noveld.step(evs, ev_vecs[evs] if evs else None)
             r_int = a.beta * norm
             if noveld_s is not None:
-                sk = [int((env.agent_pos[0] * env.height + env.agent_pos[1]) * 4 + env.agent_dir)]
-                _, norm_s = noveld_s.step(sk, st_vecs[sk])
+                if official:
+                    _, norm_s = noveld_s.step([full_obs_key(env)], obs["image"][None])
+                else:
+                    sk = [int((env.agent_pos[0] * env.height + env.agent_pos[1]) * 4 + env.agent_dir)]
+                    _, norm_s = noveld_s.step(sk, st_vecs[sk])
                 r_int = a.beta * (a.state_scale * norm_s + a.lambda_lang * norm)
             ep_int += r_int
         nq.append((o, act, r + r_int, hc_before))
@@ -713,11 +759,13 @@ def run(a):
                 nq.popleft()
             if a.recurrent:  # final observation as a non-trained entry, so bootstrap targets stay in the sequence
                 add(no, 0, 0.0, no, 0.0, iv, k=0, hc=hc, valid=False)
-            epw.writerow(dict(global_step=step, episode=ep, success=int(r > 0), wrong=int(info.get("wrong", False)),
+            ep_succ = int(info["success"] if "success" in info else r > 0)
+            epw.writerow(dict(global_step=step, episode=ep, success=ep_succ, wrong=int(ep_wrong > 0 if wp_mode else info.get("wrong", False)),
+                              **(dict(wrong_picks=ep_wrong) if wp_mode else {}),
                               length=ep_len, n_keys=len(env.placed), target=env.target, epsilon=round(eps, 4),
                               ext_return=round(ep_ext + r, 5), int_return=round(ep_int, 5)))
-            tail.append((int(r > 0), ep_len, ep_ext + r))
-            ep, ep_len, ep_int, ep_ext = ep + 1, 0, 0.0, 0.0
+            tail.append((ep_succ, ep_len, ep_ext + r))
+            ep, ep_len, ep_int, ep_ext, ep_wrong = ep + 1, 0, 0.0, 0.0, 0
             if ckpt_due:  # episode boundary: nothing in flight except the env's rng, which is saved
                 save_ckpt(step)
                 ckpt_due = False
@@ -728,6 +776,7 @@ def run(a):
                 noveld.reset_episode()
             if noveld_s is not None:
                 noveld_s.reset_episode()
+            start_state_nd(obs)
             emap = sample_descs()
             iv = ins.sample(env.target)
             no = (obs["image"], obs["direction"])
@@ -790,7 +839,15 @@ def main(argv=None):
     ap.add_argument("--agent", default="A", choices=sorted(AGENTS))
     ap.add_argument("--beta", type=float, default=0.2, help="intrinsic reward weight (B, D, E2)")
     ap.add_argument("--alpha-noveld", type=float, default=0.5)
+    ap.add_argument("--int-norm-window", type=int, default=0, help="NovelD: normalise by the mean raw bonus of the last N episodes (0 = all episodes so far)")
     ap.add_argument("--state-scale", type=float, default=0.5)
+    ap.add_argument("--no-pickup-event", action="store_true",
+                    help="B/D/E2/BE: drop the 'picked up the X key' event from the language NovelD (keep saw / entered)")
+    ap.add_argument("--wrong-penalty", type=float, default=None,
+                    help="rooms layout: wrong key gives -P, is put back, episode continues (default: wrong key ends it)")
+    ap.add_argument("--state-novelty", default="pos", choices=["pos", "official"],
+                    help="E / BE state term: pos = (x, y, dir) one-hot RND (old); official = tianjunz/NovelD "
+                         "(7x7 partial obs -> fixed random conv encoder -> RND, L2 novelty, full-grid first-visit)")
     ap.add_argument("--lambda-lang", type=float, default=0.5)
     ap.add_argument("--alpha", type=float, default=None, help="noise level 0..1; omit for clean instructions")
     ap.add_argument("--iso", action="store_true", help="isotropic noise with the same total variance")
