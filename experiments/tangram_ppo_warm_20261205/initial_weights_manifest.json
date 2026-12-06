@@ -1,0 +1,146 @@
+{
+  "A_ppo_s0_D0_N0p3": {
+    "source_device": "Mac",
+    "sha256": "3d9582019f0ec97922107091f0b5abb3723f40a05d0a4e40709337040782cc68"
+  },
+  "E_ppo_s0_D6_N0p3": {
+    "source_device": "Mac",
+    "sha256": "44d6e3cbb452e28419993c0d20e1f0c656530c5c8c24fabe7f5283d180b85115"
+  },
+  "BE_ppo_s0_D6_N0p6": {
+    "source_device": "Mac",
+    "sha256": "2961b34bbf8819be8e11f2405f49d26a096e66836662eb98be546ee762e2f1be"
+  },
+  "E_ppo_s0_D0_N0": {
+    "source_device": "Mac",
+    "sha256": "cc1cc3678137c69b61ca36046fd53e7d991d7950d06f8416c40e3e89c56800d5"
+  },
+  "B_ppo_s0_D0_N0": {
+    "source_device": "Mac",
+    "sha256": "f375687789680851cbe6b1cde02e96436eba7d10fa143b1c343cb6a7f486e3b9"
+  },
+  "B_ppo_s0_D0_N0p3": {
+    "source_device": "Mac",
+    "sha256": "5cabb0811399d0ef454c5f7b8daa10b013c5982716c47fe8e83e691f5b5ee4f3"
+  },
+  "E_ppo_s0_D0_N0p3": {
+    "source_device": "Mac",
+    "sha256": "f1774329439ce82f66ab78438299c9ee19b817bf0149f15046f2822d58913737"
+  },
+  "BE_ppo_s0_D0_N0p6": {
+    "source_device": "Mac",
+    "sha256": "eacb5f8f41f3c1726d80043c30aa81406dbf9b74cdc1a726f463ade733082414"
+  },
+  "BE_ppo_s0_D0_N0": {
+    "source_device": "Mac",
+    "sha256": "52c110e9a5a72e7d86a1148e1203cd44e374d2200505b6a9665157307179a5a8"
+  },
+  "E_ppo_s0_D6_N0p6": {
+    "source_device": "Mac",
+    "sha256": "829e2a448ee53ed68d470d7a7a9dc9bac990332f03ea900160b66c90e1258867"
+  },
+  "A_ppo_s0_D0_N0p6": {
+    "source_device": "Mac",
+    "sha256": "053dce3d6a11423f358d12cf732fb38438a06dbe3e0acf566b91f46059aceedc"
+  },
+  "BE_ppo_s0_D6_N0p3": {
+    "source_device": "Mac",
+    "sha256": "c468f8af18f0eea7d23e61eaedb5573bb337edc379ad8346551540817184a2f9"
+  },
+  "BE_ppo_s0_D6_N0": {
+    "source_device": "Mac",
+    "sha256": "25ccf9283e2bd84b8ee64f4668305aec932bff548e67b431bd4f1596664d8961"
+  },
+  "E_ppo_s0_D0_N0p6": {
+    "source_device": "Mac",
+    "sha256": "354c98c8e98cb5cc2305d5adbb3157c1f07760b0e7246611cafa3efdb495ab72"
+  },
+  "B_ppo_s0_D0_N0p6": {
+    "source_device": "Mac",
+    "sha256": "a8716aea097c17cade40b169ff4912d9bb67bde5e7ce73f7f124615b7e975cb3"
+  },
+  "A_ppo_s0_D0_N0": {
+    "source_device": "Mac",
+    "sha256": "0133d916a280f8bbd6795cf80d3db86bab829cc06978ab9f479335ba1796664d"
+  },
+  "BE_ppo_s0_D0_N0p3": {
+    "source_device": "Mac",
+    "sha256": "c75b39ccf6f658960cb3037fc1b6ea39b012ed477e37dc749206977cc4506fae"
+  },
+  "E_ppo_s0_D6_N0": {
+    "source_device": "Mac",
+    "sha256": "5ed2cfb4d7950852e4d9b0bb8abc6f48db76bc292c86179b70480b15fdf4ed8d"
+  },
+  "A_ppo_s0_D3_N0": {
+    "source_device": "Windows",
+    "sha256": "359fdc4b85a718a407bbe3e91aa56db613f6271252ce69465da87ebdf0aaf150"
+  },
+  "A_ppo_s0_D3_N0p3": {
+    "source_device": "Windows",
+    "sha256": "5e73bed5a57b662837ef7f691d374048ebc1740dfc849de312a304a1608ecf2c"
+  },
+  "A_ppo_s0_D3_N0p6": {
+    "source_device": "Windows",
+    "sha256": "30abc34dc0fcb24b6b174e215f5884607a08974b372e703e7ef06b9b4e7782e5"
+  },
+  "A_ppo_s0_D6_N0": {
+    "source_device": "Windows",
+    "sha256": "5505bd7998fbd028f124a48eda971eb11f94fdf1030737fca46728b83153a9fc"
+  },
+  "A_ppo_s0_D6_N0p3": {
+    "source_device": "Windows",
+    "sha256": "22db007034e264fd8efcf4d949021f1dee0816e2484c79293d66c9ec619e9bcc"
+  },
+  "A_ppo_s0_D6_N0p6": {
+    "source_device": "Windows",
+    "sha256": "f3bd53a07384659610a49fed3d88aeb106447aed7ffe8bb3c49e9ede06d74b07"
+  },
+  "BE_ppo_s0_D3_N0": {
+    "source_device": "Windows",
+    "sha256": "2f1218aba44e0a58901120cab668155cf4820d84aa28660072cdc56aab70c4b2"
+  },
+  "BE_ppo_s0_D3_N0p3": {
+    "source_device": "Windows",
+    "sha256": "a712204b44dce1db97392dcfd62ef5340b7f9c99914ac51483e02eaace24ef0a"
+  },
+  "BE_ppo_s0_D3_N0p6": {
+    "source_device": "Windows",
+    "sha256": "767c7a295c95af69ca3f5c1fe32fa0c876aec823a100f353a274385a5a4d73a6"
+  },
+  "B_ppo_s0_D3_N0": {
+    "source_device": "Windows",
+    "sha256": "3e23ae9127c6b32836b03e8d4c05367f2211ed8ab56dad6a19d80205a402c2d1"
+  },
+  "B_ppo_s0_D3_N0p3": {
+    "source_device": "Windows",
+    "sha256": "7642806e65c1ccf6aea04ffd89ce00518d908115dd6eae0e19cdd7fe2bd7eac0"
+  },
+  "B_ppo_s0_D3_N0p6": {
+    "source_device": "Windows",
+    "sha256": "ccb4f3ce7c9d6f1d8b2dc9d1af97ec7e978c9371a278218cfee42cfe2aa93e0a"
+  },
+  "B_ppo_s0_D6_N0": {
+    "source_device": "Windows",
+    "sha256": "ca0673f22494c7e8bbd3bb7ee90803adf7da4d16dc0240290cf4cd615b866b54"
+  },
+  "B_ppo_s0_D6_N0p3": {
+    "source_device": "Windows",
+    "sha256": "1729233aff743ca6ddb3892a81ee4591ace5be496431e3d55bc36e1fc74dfbf8"
+  },
+  "B_ppo_s0_D6_N0p6": {
+    "source_device": "Windows",
+    "sha256": "802e355839546185405038ae23f5815c34fdae0de187c4cd33af92d4c9918f4a"
+  },
+  "E_ppo_s0_D3_N0": {
+    "source_device": "Windows",
+    "sha256": "e9324bf43363a749a3c3cc7b6836db208d026712b44b07d14d1412c91ff7bd09"
+  },
+  "E_ppo_s0_D3_N0p3": {
+    "source_device": "Windows",
+    "sha256": "a2ea904f16ab387c3145a2164f3dae4b0e0b0d61e559b20c53936290be3a1ec9"
+  },
+  "E_ppo_s0_D3_N0p6": {
+    "source_device": "Windows",
+    "sha256": "9349eb637ce0364d8804a5e0686b9c247f085c435a88014c77eb6b4dfe2f9172"
+  }
+}
