@@ -1,0 +1,36 @@
+{
+  "agent": "A",
+  "algo": "ppo",
+  "seed": 1,
+  "total_steps": 1998848,
+  "episodes": 14688,
+  "wall_sec": 7098.5,
+  "final_eval": {
+    "global_step": 1998848.0,
+    "success": 0.73,
+    "wrong": 0.49,
+    "wrong_picks": 3.08,
+    "timeout": 0.27,
+    "length": 97.76,
+    "ext_return": 0.6064,
+    "success_2keys": 0.75,
+    "success_3keys": 0.7045454545454546
+  },
+  "last5_eval": {
+    "success": 0.696,
+    "wrong": 0.488,
+    "wrong_picks": 3.3980000000000006,
+    "timeout": 0.304,
+    "length": 102.96,
+    "ext_return": 0.5834999999999999,
+    "success_2keys": 0.7142857142857142,
+    "success_3keys": 0.6727272727272727
+  },
+  "train_last1000": {
+    "success": 0.676,
+    "length": 111.239,
+    "ext_return": 0.55045375
+  },
+  "initial_steps": 1998848,
+  "cumulative_steps": 3997696
+}
