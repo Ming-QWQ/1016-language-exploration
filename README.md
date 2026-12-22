@@ -97,9 +97,11 @@ python -m langexp.tangram --agent B --lang keyfeas_out/tangram/tangram_rooms_lan
 python -m langexp.tangram_summarize --runs runs_tangram_complex --out runs_tangram_complex/summary_all.csv
 ```
 
-## 未上传的内容
+## 原始运行文件和未上传的内容
 
-模型权重和 checkpoint（`*.pt`）、完整 runs 目录、每回合训练日志 `train_episodes.csv`、第三方数据（KiloGram、XKCD、Zettersten & Lupyan 颜色数据）都没有放进仓库，留在本地电脑上。运行所需的 CLIP 向量已放在 `keyfeas_out/tangram/`，用仓库里的向量训练时可以跳过上面的第 1 步。
+Windows 上的模型权重、检查点、训练日志和完整 runs 目录在 [raw/windows](raw)（约 350 MB，克隆仓库时会一并下载）。运行所需的 CLIP 向量在 `keyfeas_out/tangram/`，用仓库里的向量训练时可以跳过上面的第 1 步。
+
+第三方数据（KiloGram、XKCD、Zettersten & Lupyan 颜色数据）没有放进仓库。Mac 上训练的权重和日志也不在仓库里。
 
 ## 与 Mu et al. 2022 原始实现的差别
 

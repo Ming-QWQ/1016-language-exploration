@@ -1,0 +1,341 @@
+desc_id,kind,local_id,key,easy,hard
+0,event,0,saw|key|red,saw a red key,saw a magenta dax
+1,event,1,saw|key|green,saw a green key,saw a pale green dax
+2,event,2,saw|key|blue,saw a blue key,saw a light blue dax
+3,event,3,saw|key|purple,saw a purple key,saw a light purple dax
+4,event,4,saw|key|yellow,saw a yellow key,saw an olive dax
+5,event,5,saw|key|grey,saw a grey key,saw a grey green dax
+6,event,6,saw|ball|red,saw a red ball,saw a magenta wug
+7,event,7,saw|ball|green,saw a green ball,saw a pale green wug
+8,event,8,saw|ball|blue,saw a blue ball,saw a light blue wug
+9,event,9,saw|ball|purple,saw a purple ball,saw a light purple wug
+10,event,10,saw|ball|yellow,saw a yellow ball,saw an olive wug
+11,event,11,saw|ball|grey,saw a grey ball,saw a grey green wug
+12,event,12,saw|box|red,saw a red box,saw a magenta blicket
+13,event,13,saw|box|green,saw a green box,saw a pale green blicket
+14,event,14,saw|box|blue,saw a blue box,saw a light blue blicket
+15,event,15,saw|box|purple,saw a purple box,saw a light purple blicket
+16,event,16,saw|box|yellow,saw a yellow box,saw an olive blicket
+17,event,17,saw|box|grey,saw a grey box,saw a grey green blicket
+18,event,18,saw|door|red|open,saw an open red door,saw an open magenta toma
+19,event,19,saw|door|green|open,saw an open green door,saw an open pale green toma
+20,event,20,saw|door|blue|open,saw an open blue door,saw an open light blue toma
+21,event,21,saw|door|purple|open,saw an open purple door,saw an open light purple toma
+22,event,22,saw|door|yellow|open,saw an open yellow door,saw an open olive toma
+23,event,23,saw|door|grey|open,saw an open grey door,saw an open grey green toma
+24,event,24,saw|door|red|closed,saw a closed red door,saw a closed magenta toma
+25,event,25,saw|door|green|closed,saw a closed green door,saw a closed pale green toma
+26,event,26,saw|door|blue|closed,saw a closed blue door,saw a closed light blue toma
+27,event,27,saw|door|purple|closed,saw a closed purple door,saw a closed light purple toma
+28,event,28,saw|door|yellow|closed,saw a closed yellow door,saw a closed olive toma
+29,event,29,saw|door|grey|closed,saw a closed grey door,saw a closed grey green toma
+30,event,30,saw|door|red|locked,saw a locked red door,saw a locked magenta toma
+31,event,31,saw|door|green|locked,saw a locked green door,saw a locked pale green toma
+32,event,32,saw|door|blue|locked,saw a locked blue door,saw a locked light blue toma
+33,event,33,saw|door|purple|locked,saw a locked purple door,saw a locked light purple toma
+34,event,34,saw|door|yellow|locked,saw a locked yellow door,saw a locked olive toma
+35,event,35,saw|door|grey|locked,saw a locked grey door,saw a locked grey green toma
+36,event,36,saw|goal|green,saw a green goal square,saw a pale green modi
+37,event,37,picked_up|key|red,picked up the red key,picked up the magenta dax
+38,event,38,picked_up|key|green,picked up the green key,picked up the pale green dax
+39,event,39,picked_up|key|blue,picked up the blue key,picked up the light blue dax
+40,event,40,picked_up|key|purple,picked up the purple key,picked up the light purple dax
+41,event,41,picked_up|key|yellow,picked up the yellow key,picked up the olive dax
+42,event,42,picked_up|key|grey,picked up the grey key,picked up the grey green dax
+43,event,43,picked_up|ball|red,picked up the red ball,picked up the magenta wug
+44,event,44,picked_up|ball|green,picked up the green ball,picked up the pale green wug
+45,event,45,picked_up|ball|blue,picked up the blue ball,picked up the light blue wug
+46,event,46,picked_up|ball|purple,picked up the purple ball,picked up the light purple wug
+47,event,47,picked_up|ball|yellow,picked up the yellow ball,picked up the olive wug
+48,event,48,picked_up|ball|grey,picked up the grey ball,picked up the grey green wug
+49,event,49,picked_up|box|red,picked up the red box,picked up the magenta blicket
+50,event,50,picked_up|box|green,picked up the green box,picked up the pale green blicket
+51,event,51,picked_up|box|blue,picked up the blue box,picked up the light blue blicket
+52,event,52,picked_up|box|purple,picked up the purple box,picked up the light purple blicket
+53,event,53,picked_up|box|yellow,picked up the yellow box,picked up the olive blicket
+54,event,54,picked_up|box|grey,picked up the grey box,picked up the grey green blicket
+55,event,55,dropped|key|red,dropped the red key,dropped the magenta dax
+56,event,56,dropped|key|green,dropped the green key,dropped the pale green dax
+57,event,57,dropped|key|blue,dropped the blue key,dropped the light blue dax
+58,event,58,dropped|key|purple,dropped the purple key,dropped the light purple dax
+59,event,59,dropped|key|yellow,dropped the yellow key,dropped the olive dax
+60,event,60,dropped|key|grey,dropped the grey key,dropped the grey green dax
+61,event,61,dropped|ball|red,dropped the red ball,dropped the magenta wug
+62,event,62,dropped|ball|green,dropped the green ball,dropped the pale green wug
+63,event,63,dropped|ball|blue,dropped the blue ball,dropped the light blue wug
+64,event,64,dropped|ball|purple,dropped the purple ball,dropped the light purple wug
+65,event,65,dropped|ball|yellow,dropped the yellow ball,dropped the olive wug
+66,event,66,dropped|ball|grey,dropped the grey ball,dropped the grey green wug
+67,event,67,dropped|box|red,dropped the red box,dropped the magenta blicket
+68,event,68,dropped|box|green,dropped the green box,dropped the pale green blicket
+69,event,69,dropped|box|blue,dropped the blue box,dropped the light blue blicket
+70,event,70,dropped|box|purple,dropped the purple box,dropped the light purple blicket
+71,event,71,dropped|box|yellow,dropped the yellow box,dropped the olive blicket
+72,event,72,dropped|box|grey,dropped the grey box,dropped the grey green blicket
+73,event,73,opened|door|red,opened the red door,opened the magenta toma
+74,event,74,opened|door|green,opened the green door,opened the pale green toma
+75,event,75,opened|door|blue,opened the blue door,opened the light blue toma
+76,event,76,opened|door|purple,opened the purple door,opened the light purple toma
+77,event,77,opened|door|yellow,opened the yellow door,opened the olive toma
+78,event,78,opened|door|grey,opened the grey door,opened the grey green toma
+79,event,79,unlocked|door|red,unlocked the red door,unlocked the magenta toma
+80,event,80,unlocked|door|green,unlocked the green door,unlocked the pale green toma
+81,event,81,unlocked|door|blue,unlocked the blue door,unlocked the light blue toma
+82,event,82,unlocked|door|purple,unlocked the purple door,unlocked the light purple toma
+83,event,83,unlocked|door|yellow,unlocked the yellow door,unlocked the olive toma
+84,event,84,unlocked|door|grey,unlocked the grey door,unlocked the grey green toma
+85,event,85,closed|door|red,closed the red door,closed the magenta toma
+86,event,86,closed|door|green,closed the green door,closed the pale green toma
+87,event,87,closed|door|blue,closed the blue door,closed the light blue toma
+88,event,88,closed|door|purple,closed the purple door,closed the light purple toma
+89,event,89,closed|door|yellow,closed the yellow door,closed the olive toma
+90,event,90,closed|door|grey,closed the grey door,closed the grey green toma
+91,event,91,tried_locked|door|red,tried to open the locked red door,tried to open the locked magenta toma
+92,event,92,tried_locked|door|green,tried to open the locked green door,tried to open the locked pale green toma
+93,event,93,tried_locked|door|blue,tried to open the locked blue door,tried to open the locked light blue toma
+94,event,94,tried_locked|door|purple,tried to open the locked purple door,tried to open the locked light purple toma
+95,event,95,tried_locked|door|yellow,tried to open the locked yellow door,tried to open the locked olive toma
+96,event,96,tried_locked|door|grey,tried to open the locked grey door,tried to open the locked grey green toma
+97,event,97,reached|goal|green,reached the green goal square,reached the pale green modi
+98,phrase,0,"('obj', Entity(obj='key', color='red', state=''), 0)","a red key near, ahead","a magenta dax near, ahead"
+99,phrase,1,"('obj', Entity(obj='key', color='red', state=''), 1)","a red key far, ahead","a magenta dax far, ahead"
+100,phrase,2,"('obj', Entity(obj='key', color='red', state=''), 2)","a red key near, to the left","a magenta dax near, to the left"
+101,phrase,3,"('obj', Entity(obj='key', color='red', state=''), 3)","a red key far, to the left","a magenta dax far, to the left"
+102,phrase,4,"('obj', Entity(obj='key', color='red', state=''), 4)","a red key near, to the right","a magenta dax near, to the right"
+103,phrase,5,"('obj', Entity(obj='key', color='red', state=''), 5)","a red key far, to the right","a magenta dax far, to the right"
+104,phrase,6,"('obj', Entity(obj='key', color='green', state=''), 0)","a green key near, ahead","a pale green dax near, ahead"
+105,phrase,7,"('obj', Entity(obj='key', color='green', state=''), 1)","a green key far, ahead","a pale green dax far, ahead"
+106,phrase,8,"('obj', Entity(obj='key', color='green', state=''), 2)","a green key near, to the left","a pale green dax near, to the left"
+107,phrase,9,"('obj', Entity(obj='key', color='green', state=''), 3)","a green key far, to the left","a pale green dax far, to the left"
+108,phrase,10,"('obj', Entity(obj='key', color='green', state=''), 4)","a green key near, to the right","a pale green dax near, to the right"
+109,phrase,11,"('obj', Entity(obj='key', color='green', state=''), 5)","a green key far, to the right","a pale green dax far, to the right"
+110,phrase,12,"('obj', Entity(obj='key', color='blue', state=''), 0)","a blue key near, ahead","a light blue dax near, ahead"
+111,phrase,13,"('obj', Entity(obj='key', color='blue', state=''), 1)","a blue key far, ahead","a light blue dax far, ahead"
+112,phrase,14,"('obj', Entity(obj='key', color='blue', state=''), 2)","a blue key near, to the left","a light blue dax near, to the left"
+113,phrase,15,"('obj', Entity(obj='key', color='blue', state=''), 3)","a blue key far, to the left","a light blue dax far, to the left"
+114,phrase,16,"('obj', Entity(obj='key', color='blue', state=''), 4)","a blue key near, to the right","a light blue dax near, to the right"
+115,phrase,17,"('obj', Entity(obj='key', color='blue', state=''), 5)","a blue key far, to the right","a light blue dax far, to the right"
+116,phrase,18,"('obj', Entity(obj='key', color='purple', state=''), 0)","a purple key near, ahead","a light purple dax near, ahead"
+117,phrase,19,"('obj', Entity(obj='key', color='purple', state=''), 1)","a purple key far, ahead","a light purple dax far, ahead"
+118,phrase,20,"('obj', Entity(obj='key', color='purple', state=''), 2)","a purple key near, to the left","a light purple dax near, to the left"
+119,phrase,21,"('obj', Entity(obj='key', color='purple', state=''), 3)","a purple key far, to the left","a light purple dax far, to the left"
+120,phrase,22,"('obj', Entity(obj='key', color='purple', state=''), 4)","a purple key near, to the right","a light purple dax near, to the right"
+121,phrase,23,"('obj', Entity(obj='key', color='purple', state=''), 5)","a purple key far, to the right","a light purple dax far, to the right"
+122,phrase,24,"('obj', Entity(obj='key', color='yellow', state=''), 0)","a yellow key near, ahead","an olive dax near, ahead"
+123,phrase,25,"('obj', Entity(obj='key', color='yellow', state=''), 1)","a yellow key far, ahead","an olive dax far, ahead"
+124,phrase,26,"('obj', Entity(obj='key', color='yellow', state=''), 2)","a yellow key near, to the left","an olive dax near, to the left"
+125,phrase,27,"('obj', Entity(obj='key', color='yellow', state=''), 3)","a yellow key far, to the left","an olive dax far, to the left"
+126,phrase,28,"('obj', Entity(obj='key', color='yellow', state=''), 4)","a yellow key near, to the right","an olive dax near, to the right"
+127,phrase,29,"('obj', Entity(obj='key', color='yellow', state=''), 5)","a yellow key far, to the right","an olive dax far, to the right"
+128,phrase,30,"('obj', Entity(obj='key', color='grey', state=''), 0)","a grey key near, ahead","a grey green dax near, ahead"
+129,phrase,31,"('obj', Entity(obj='key', color='grey', state=''), 1)","a grey key far, ahead","a grey green dax far, ahead"
+130,phrase,32,"('obj', Entity(obj='key', color='grey', state=''), 2)","a grey key near, to the left","a grey green dax near, to the left"
+131,phrase,33,"('obj', Entity(obj='key', color='grey', state=''), 3)","a grey key far, to the left","a grey green dax far, to the left"
+132,phrase,34,"('obj', Entity(obj='key', color='grey', state=''), 4)","a grey key near, to the right","a grey green dax near, to the right"
+133,phrase,35,"('obj', Entity(obj='key', color='grey', state=''), 5)","a grey key far, to the right","a grey green dax far, to the right"
+134,phrase,36,"('obj', Entity(obj='ball', color='red', state=''), 0)","a red ball near, ahead","a magenta wug near, ahead"
+135,phrase,37,"('obj', Entity(obj='ball', color='red', state=''), 1)","a red ball far, ahead","a magenta wug far, ahead"
+136,phrase,38,"('obj', Entity(obj='ball', color='red', state=''), 2)","a red ball near, to the left","a magenta wug near, to the left"
+137,phrase,39,"('obj', Entity(obj='ball', color='red', state=''), 3)","a red ball far, to the left","a magenta wug far, to the left"
+138,phrase,40,"('obj', Entity(obj='ball', color='red', state=''), 4)","a red ball near, to the right","a magenta wug near, to the right"
+139,phrase,41,"('obj', Entity(obj='ball', color='red', state=''), 5)","a red ball far, to the right","a magenta wug far, to the right"
+140,phrase,42,"('obj', Entity(obj='ball', color='green', state=''), 0)","a green ball near, ahead","a pale green wug near, ahead"
+141,phrase,43,"('obj', Entity(obj='ball', color='green', state=''), 1)","a green ball far, ahead","a pale green wug far, ahead"
+142,phrase,44,"('obj', Entity(obj='ball', color='green', state=''), 2)","a green ball near, to the left","a pale green wug near, to the left"
+143,phrase,45,"('obj', Entity(obj='ball', color='green', state=''), 3)","a green ball far, to the left","a pale green wug far, to the left"
+144,phrase,46,"('obj', Entity(obj='ball', color='green', state=''), 4)","a green ball near, to the right","a pale green wug near, to the right"
+145,phrase,47,"('obj', Entity(obj='ball', color='green', state=''), 5)","a green ball far, to the right","a pale green wug far, to the right"
+146,phrase,48,"('obj', Entity(obj='ball', color='blue', state=''), 0)","a blue ball near, ahead","a light blue wug near, ahead"
+147,phrase,49,"('obj', Entity(obj='ball', color='blue', state=''), 1)","a blue ball far, ahead","a light blue wug far, ahead"
+148,phrase,50,"('obj', Entity(obj='ball', color='blue', state=''), 2)","a blue ball near, to the left","a light blue wug near, to the left"
+149,phrase,51,"('obj', Entity(obj='ball', color='blue', state=''), 3)","a blue ball far, to the left","a light blue wug far, to the left"
+150,phrase,52,"('obj', Entity(obj='ball', color='blue', state=''), 4)","a blue ball near, to the right","a light blue wug near, to the right"
+151,phrase,53,"('obj', Entity(obj='ball', color='blue', state=''), 5)","a blue ball far, to the right","a light blue wug far, to the right"
+152,phrase,54,"('obj', Entity(obj='ball', color='purple', state=''), 0)","a purple ball near, ahead","a light purple wug near, ahead"
+153,phrase,55,"('obj', Entity(obj='ball', color='purple', state=''), 1)","a purple ball far, ahead","a light purple wug far, ahead"
+154,phrase,56,"('obj', Entity(obj='ball', color='purple', state=''), 2)","a purple ball near, to the left","a light purple wug near, to the left"
+155,phrase,57,"('obj', Entity(obj='ball', color='purple', state=''), 3)","a purple ball far, to the left","a light purple wug far, to the left"
+156,phrase,58,"('obj', Entity(obj='ball', color='purple', state=''), 4)","a purple ball near, to the right","a light purple wug near, to the right"
+157,phrase,59,"('obj', Entity(obj='ball', color='purple', state=''), 5)","a purple ball far, to the right","a light purple wug far, to the right"
+158,phrase,60,"('obj', Entity(obj='ball', color='yellow', state=''), 0)","a yellow ball near, ahead","an olive wug near, ahead"
+159,phrase,61,"('obj', Entity(obj='ball', color='yellow', state=''), 1)","a yellow ball far, ahead","an olive wug far, ahead"
+160,phrase,62,"('obj', Entity(obj='ball', color='yellow', state=''), 2)","a yellow ball near, to the left","an olive wug near, to the left"
+161,phrase,63,"('obj', Entity(obj='ball', color='yellow', state=''), 3)","a yellow ball far, to the left","an olive wug far, to the left"
+162,phrase,64,"('obj', Entity(obj='ball', color='yellow', state=''), 4)","a yellow ball near, to the right","an olive wug near, to the right"
+163,phrase,65,"('obj', Entity(obj='ball', color='yellow', state=''), 5)","a yellow ball far, to the right","an olive wug far, to the right"
+164,phrase,66,"('obj', Entity(obj='ball', color='grey', state=''), 0)","a grey ball near, ahead","a grey green wug near, ahead"
+165,phrase,67,"('obj', Entity(obj='ball', color='grey', state=''), 1)","a grey ball far, ahead","a grey green wug far, ahead"
+166,phrase,68,"('obj', Entity(obj='ball', color='grey', state=''), 2)","a grey ball near, to the left","a grey green wug near, to the left"
+167,phrase,69,"('obj', Entity(obj='ball', color='grey', state=''), 3)","a grey ball far, to the left","a grey green wug far, to the left"
+168,phrase,70,"('obj', Entity(obj='ball', color='grey', state=''), 4)","a grey ball near, to the right","a grey green wug near, to the right"
+169,phrase,71,"('obj', Entity(obj='ball', color='grey', state=''), 5)","a grey ball far, to the right","a grey green wug far, to the right"
+170,phrase,72,"('obj', Entity(obj='box', color='red', state=''), 0)","a red box near, ahead","a magenta blicket near, ahead"
+171,phrase,73,"('obj', Entity(obj='box', color='red', state=''), 1)","a red box far, ahead","a magenta blicket far, ahead"
+172,phrase,74,"('obj', Entity(obj='box', color='red', state=''), 2)","a red box near, to the left","a magenta blicket near, to the left"
+173,phrase,75,"('obj', Entity(obj='box', color='red', state=''), 3)","a red box far, to the left","a magenta blicket far, to the left"
+174,phrase,76,"('obj', Entity(obj='box', color='red', state=''), 4)","a red box near, to the right","a magenta blicket near, to the right"
+175,phrase,77,"('obj', Entity(obj='box', color='red', state=''), 5)","a red box far, to the right","a magenta blicket far, to the right"
+176,phrase,78,"('obj', Entity(obj='box', color='green', state=''), 0)","a green box near, ahead","a pale green blicket near, ahead"
+177,phrase,79,"('obj', Entity(obj='box', color='green', state=''), 1)","a green box far, ahead","a pale green blicket far, ahead"
+178,phrase,80,"('obj', Entity(obj='box', color='green', state=''), 2)","a green box near, to the left","a pale green blicket near, to the left"
+179,phrase,81,"('obj', Entity(obj='box', color='green', state=''), 3)","a green box far, to the left","a pale green blicket far, to the left"
+180,phrase,82,"('obj', Entity(obj='box', color='green', state=''), 4)","a green box near, to the right","a pale green blicket near, to the right"
+181,phrase,83,"('obj', Entity(obj='box', color='green', state=''), 5)","a green box far, to the right","a pale green blicket far, to the right"
+182,phrase,84,"('obj', Entity(obj='box', color='blue', state=''), 0)","a blue box near, ahead","a light blue blicket near, ahead"
+183,phrase,85,"('obj', Entity(obj='box', color='blue', state=''), 1)","a blue box far, ahead","a light blue blicket far, ahead"
+184,phrase,86,"('obj', Entity(obj='box', color='blue', state=''), 2)","a blue box near, to the left","a light blue blicket near, to the left"
+185,phrase,87,"('obj', Entity(obj='box', color='blue', state=''), 3)","a blue box far, to the left","a light blue blicket far, to the left"
+186,phrase,88,"('obj', Entity(obj='box', color='blue', state=''), 4)","a blue box near, to the right","a light blue blicket near, to the right"
+187,phrase,89,"('obj', Entity(obj='box', color='blue', state=''), 5)","a blue box far, to the right","a light blue blicket far, to the right"
+188,phrase,90,"('obj', Entity(obj='box', color='purple', state=''), 0)","a purple box near, ahead","a light purple blicket near, ahead"
+189,phrase,91,"('obj', Entity(obj='box', color='purple', state=''), 1)","a purple box far, ahead","a light purple blicket far, ahead"
+190,phrase,92,"('obj', Entity(obj='box', color='purple', state=''), 2)","a purple box near, to the left","a light purple blicket near, to the left"
+191,phrase,93,"('obj', Entity(obj='box', color='purple', state=''), 3)","a purple box far, to the left","a light purple blicket far, to the left"
+192,phrase,94,"('obj', Entity(obj='box', color='purple', state=''), 4)","a purple box near, to the right","a light purple blicket near, to the right"
+193,phrase,95,"('obj', Entity(obj='box', color='purple', state=''), 5)","a purple box far, to the right","a light purple blicket far, to the right"
+194,phrase,96,"('obj', Entity(obj='box', color='yellow', state=''), 0)","a yellow box near, ahead","an olive blicket near, ahead"
+195,phrase,97,"('obj', Entity(obj='box', color='yellow', state=''), 1)","a yellow box far, ahead","an olive blicket far, ahead"
+196,phrase,98,"('obj', Entity(obj='box', color='yellow', state=''), 2)","a yellow box near, to the left","an olive blicket near, to the left"
+197,phrase,99,"('obj', Entity(obj='box', color='yellow', state=''), 3)","a yellow box far, to the left","an olive blicket far, to the left"
+198,phrase,100,"('obj', Entity(obj='box', color='yellow', state=''), 4)","a yellow box near, to the right","an olive blicket near, to the right"
+199,phrase,101,"('obj', Entity(obj='box', color='yellow', state=''), 5)","a yellow box far, to the right","an olive blicket far, to the right"
+200,phrase,102,"('obj', Entity(obj='box', color='grey', state=''), 0)","a grey box near, ahead","a grey green blicket near, ahead"
+201,phrase,103,"('obj', Entity(obj='box', color='grey', state=''), 1)","a grey box far, ahead","a grey green blicket far, ahead"
+202,phrase,104,"('obj', Entity(obj='box', color='grey', state=''), 2)","a grey box near, to the left","a grey green blicket near, to the left"
+203,phrase,105,"('obj', Entity(obj='box', color='grey', state=''), 3)","a grey box far, to the left","a grey green blicket far, to the left"
+204,phrase,106,"('obj', Entity(obj='box', color='grey', state=''), 4)","a grey box near, to the right","a grey green blicket near, to the right"
+205,phrase,107,"('obj', Entity(obj='box', color='grey', state=''), 5)","a grey box far, to the right","a grey green blicket far, to the right"
+206,phrase,108,"('obj', Entity(obj='door', color='red', state='open'), 0)","an open red door near, ahead","an open magenta toma near, ahead"
+207,phrase,109,"('obj', Entity(obj='door', color='red', state='open'), 1)","an open red door far, ahead","an open magenta toma far, ahead"
+208,phrase,110,"('obj', Entity(obj='door', color='red', state='open'), 2)","an open red door near, to the left","an open magenta toma near, to the left"
+209,phrase,111,"('obj', Entity(obj='door', color='red', state='open'), 3)","an open red door far, to the left","an open magenta toma far, to the left"
+210,phrase,112,"('obj', Entity(obj='door', color='red', state='open'), 4)","an open red door near, to the right","an open magenta toma near, to the right"
+211,phrase,113,"('obj', Entity(obj='door', color='red', state='open'), 5)","an open red door far, to the right","an open magenta toma far, to the right"
+212,phrase,114,"('obj', Entity(obj='door', color='green', state='open'), 0)","an open green door near, ahead","an open pale green toma near, ahead"
+213,phrase,115,"('obj', Entity(obj='door', color='green', state='open'), 1)","an open green door far, ahead","an open pale green toma far, ahead"
+214,phrase,116,"('obj', Entity(obj='door', color='green', state='open'), 2)","an open green door near, to the left","an open pale green toma near, to the left"
+215,phrase,117,"('obj', Entity(obj='door', color='green', state='open'), 3)","an open green door far, to the left","an open pale green toma far, to the left"
+216,phrase,118,"('obj', Entity(obj='door', color='green', state='open'), 4)","an open green door near, to the right","an open pale green toma near, to the right"
+217,phrase,119,"('obj', Entity(obj='door', color='green', state='open'), 5)","an open green door far, to the right","an open pale green toma far, to the right"
+218,phrase,120,"('obj', Entity(obj='door', color='blue', state='open'), 0)","an open blue door near, ahead","an open light blue toma near, ahead"
+219,phrase,121,"('obj', Entity(obj='door', color='blue', state='open'), 1)","an open blue door far, ahead","an open light blue toma far, ahead"
+220,phrase,122,"('obj', Entity(obj='door', color='blue', state='open'), 2)","an open blue door near, to the left","an open light blue toma near, to the left"
+221,phrase,123,"('obj', Entity(obj='door', color='blue', state='open'), 3)","an open blue door far, to the left","an open light blue toma far, to the left"
+222,phrase,124,"('obj', Entity(obj='door', color='blue', state='open'), 4)","an open blue door near, to the right","an open light blue toma near, to the right"
+223,phrase,125,"('obj', Entity(obj='door', color='blue', state='open'), 5)","an open blue door far, to the right","an open light blue toma far, to the right"
+224,phrase,126,"('obj', Entity(obj='door', color='purple', state='open'), 0)","an open purple door near, ahead","an open light purple toma near, ahead"
+225,phrase,127,"('obj', Entity(obj='door', color='purple', state='open'), 1)","an open purple door far, ahead","an open light purple toma far, ahead"
+226,phrase,128,"('obj', Entity(obj='door', color='purple', state='open'), 2)","an open purple door near, to the left","an open light purple toma near, to the left"
+227,phrase,129,"('obj', Entity(obj='door', color='purple', state='open'), 3)","an open purple door far, to the left","an open light purple toma far, to the left"
+228,phrase,130,"('obj', Entity(obj='door', color='purple', state='open'), 4)","an open purple door near, to the right","an open light purple toma near, to the right"
+229,phrase,131,"('obj', Entity(obj='door', color='purple', state='open'), 5)","an open purple door far, to the right","an open light purple toma far, to the right"
+230,phrase,132,"('obj', Entity(obj='door', color='yellow', state='open'), 0)","an open yellow door near, ahead","an open olive toma near, ahead"
+231,phrase,133,"('obj', Entity(obj='door', color='yellow', state='open'), 1)","an open yellow door far, ahead","an open olive toma far, ahead"
+232,phrase,134,"('obj', Entity(obj='door', color='yellow', state='open'), 2)","an open yellow door near, to the left","an open olive toma near, to the left"
+233,phrase,135,"('obj', Entity(obj='door', color='yellow', state='open'), 3)","an open yellow door far, to the left","an open olive toma far, to the left"
+234,phrase,136,"('obj', Entity(obj='door', color='yellow', state='open'), 4)","an open yellow door near, to the right","an open olive toma near, to the right"
+235,phrase,137,"('obj', Entity(obj='door', color='yellow', state='open'), 5)","an open yellow door far, to the right","an open olive toma far, to the right"
+236,phrase,138,"('obj', Entity(obj='door', color='grey', state='open'), 0)","an open grey door near, ahead","an open grey green toma near, ahead"
+237,phrase,139,"('obj', Entity(obj='door', color='grey', state='open'), 1)","an open grey door far, ahead","an open grey green toma far, ahead"
+238,phrase,140,"('obj', Entity(obj='door', color='grey', state='open'), 2)","an open grey door near, to the left","an open grey green toma near, to the left"
+239,phrase,141,"('obj', Entity(obj='door', color='grey', state='open'), 3)","an open grey door far, to the left","an open grey green toma far, to the left"
+240,phrase,142,"('obj', Entity(obj='door', color='grey', state='open'), 4)","an open grey door near, to the right","an open grey green toma near, to the right"
+241,phrase,143,"('obj', Entity(obj='door', color='grey', state='open'), 5)","an open grey door far, to the right","an open grey green toma far, to the right"
+242,phrase,144,"('obj', Entity(obj='door', color='red', state='closed'), 0)","a closed red door near, ahead","a closed magenta toma near, ahead"
+243,phrase,145,"('obj', Entity(obj='door', color='red', state='closed'), 1)","a closed red door far, ahead","a closed magenta toma far, ahead"
+244,phrase,146,"('obj', Entity(obj='door', color='red', state='closed'), 2)","a closed red door near, to the left","a closed magenta toma near, to the left"
+245,phrase,147,"('obj', Entity(obj='door', color='red', state='closed'), 3)","a closed red door far, to the left","a closed magenta toma far, to the left"
+246,phrase,148,"('obj', Entity(obj='door', color='red', state='closed'), 4)","a closed red door near, to the right","a closed magenta toma near, to the right"
+247,phrase,149,"('obj', Entity(obj='door', color='red', state='closed'), 5)","a closed red door far, to the right","a closed magenta toma far, to the right"
+248,phrase,150,"('obj', Entity(obj='door', color='green', state='closed'), 0)","a closed green door near, ahead","a closed pale green toma near, ahead"
+249,phrase,151,"('obj', Entity(obj='door', color='green', state='closed'), 1)","a closed green door far, ahead","a closed pale green toma far, ahead"
+250,phrase,152,"('obj', Entity(obj='door', color='green', state='closed'), 2)","a closed green door near, to the left","a closed pale green toma near, to the left"
+251,phrase,153,"('obj', Entity(obj='door', color='green', state='closed'), 3)","a closed green door far, to the left","a closed pale green toma far, to the left"
+252,phrase,154,"('obj', Entity(obj='door', color='green', state='closed'), 4)","a closed green door near, to the right","a closed pale green toma near, to the right"
+253,phrase,155,"('obj', Entity(obj='door', color='green', state='closed'), 5)","a closed green door far, to the right","a closed pale green toma far, to the right"
+254,phrase,156,"('obj', Entity(obj='door', color='blue', state='closed'), 0)","a closed blue door near, ahead","a closed light blue toma near, ahead"
+255,phrase,157,"('obj', Entity(obj='door', color='blue', state='closed'), 1)","a closed blue door far, ahead","a closed light blue toma far, ahead"
+256,phrase,158,"('obj', Entity(obj='door', color='blue', state='closed'), 2)","a closed blue door near, to the left","a closed light blue toma near, to the left"
+257,phrase,159,"('obj', Entity(obj='door', color='blue', state='closed'), 3)","a closed blue door far, to the left","a closed light blue toma far, to the left"
+258,phrase,160,"('obj', Entity(obj='door', color='blue', state='closed'), 4)","a closed blue door near, to the right","a closed light blue toma near, to the right"
+259,phrase,161,"('obj', Entity(obj='door', color='blue', state='closed'), 5)","a closed blue door far, to the right","a closed light blue toma far, to the right"
+260,phrase,162,"('obj', Entity(obj='door', color='purple', state='closed'), 0)","a closed purple door near, ahead","a closed light purple toma near, ahead"
+261,phrase,163,"('obj', Entity(obj='door', color='purple', state='closed'), 1)","a closed purple door far, ahead","a closed light purple toma far, ahead"
+262,phrase,164,"('obj', Entity(obj='door', color='purple', state='closed'), 2)","a closed purple door near, to the left","a closed light purple toma near, to the left"
+263,phrase,165,"('obj', Entity(obj='door', color='purple', state='closed'), 3)","a closed purple door far, to the left","a closed light purple toma far, to the left"
+264,phrase,166,"('obj', Entity(obj='door', color='purple', state='closed'), 4)","a closed purple door near, to the right","a closed light purple toma near, to the right"
+265,phrase,167,"('obj', Entity(obj='door', color='purple', state='closed'), 5)","a closed purple door far, to the right","a closed light purple toma far, to the right"
+266,phrase,168,"('obj', Entity(obj='door', color='yellow', state='closed'), 0)","a closed yellow door near, ahead","a closed olive toma near, ahead"
+267,phrase,169,"('obj', Entity(obj='door', color='yellow', state='closed'), 1)","a closed yellow door far, ahead","a closed olive toma far, ahead"
+268,phrase,170,"('obj', Entity(obj='door', color='yellow', state='closed'), 2)","a closed yellow door near, to the left","a closed olive toma near, to the left"
+269,phrase,171,"('obj', Entity(obj='door', color='yellow', state='closed'), 3)","a closed yellow door far, to the left","a closed olive toma far, to the left"
+270,phrase,172,"('obj', Entity(obj='door', color='yellow', state='closed'), 4)","a closed yellow door near, to the right","a closed olive toma near, to the right"
+271,phrase,173,"('obj', Entity(obj='door', color='yellow', state='closed'), 5)","a closed yellow door far, to the right","a closed olive toma far, to the right"
+272,phrase,174,"('obj', Entity(obj='door', color='grey', state='closed'), 0)","a closed grey door near, ahead","a closed grey green toma near, ahead"
+273,phrase,175,"('obj', Entity(obj='door', color='grey', state='closed'), 1)","a closed grey door far, ahead","a closed grey green toma far, ahead"
+274,phrase,176,"('obj', Entity(obj='door', color='grey', state='closed'), 2)","a closed grey door near, to the left","a closed grey green toma near, to the left"
+275,phrase,177,"('obj', Entity(obj='door', color='grey', state='closed'), 3)","a closed grey door far, to the left","a closed grey green toma far, to the left"
+276,phrase,178,"('obj', Entity(obj='door', color='grey', state='closed'), 4)","a closed grey door near, to the right","a closed grey green toma near, to the right"
+277,phrase,179,"('obj', Entity(obj='door', color='grey', state='closed'), 5)","a closed grey door far, to the right","a closed grey green toma far, to the right"
+278,phrase,180,"('obj', Entity(obj='door', color='red', state='locked'), 0)","a locked red door near, ahead","a locked magenta toma near, ahead"
+279,phrase,181,"('obj', Entity(obj='door', color='red', state='locked'), 1)","a locked red door far, ahead","a locked magenta toma far, ahead"
+280,phrase,182,"('obj', Entity(obj='door', color='red', state='locked'), 2)","a locked red door near, to the left","a locked magenta toma near, to the left"
+281,phrase,183,"('obj', Entity(obj='door', color='red', state='locked'), 3)","a locked red door far, to the left","a locked magenta toma far, to the left"
+282,phrase,184,"('obj', Entity(obj='door', color='red', state='locked'), 4)","a locked red door near, to the right","a locked magenta toma near, to the right"
+283,phrase,185,"('obj', Entity(obj='door', color='red', state='locked'), 5)","a locked red door far, to the right","a locked magenta toma far, to the right"
+284,phrase,186,"('obj', Entity(obj='door', color='green', state='locked'), 0)","a locked green door near, ahead","a locked pale green toma near, ahead"
+285,phrase,187,"('obj', Entity(obj='door', color='green', state='locked'), 1)","a locked green door far, ahead","a locked pale green toma far, ahead"
+286,phrase,188,"('obj', Entity(obj='door', color='green', state='locked'), 2)","a locked green door near, to the left","a locked pale green toma near, to the left"
+287,phrase,189,"('obj', Entity(obj='door', color='green', state='locked'), 3)","a locked green door far, to the left","a locked pale green toma far, to the left"
+288,phrase,190,"('obj', Entity(obj='door', color='green', state='locked'), 4)","a locked green door near, to the right","a locked pale green toma near, to the right"
+289,phrase,191,"('obj', Entity(obj='door', color='green', state='locked'), 5)","a locked green door far, to the right","a locked pale green toma far, to the right"
+290,phrase,192,"('obj', Entity(obj='door', color='blue', state='locked'), 0)","a locked blue door near, ahead","a locked light blue toma near, ahead"
+291,phrase,193,"('obj', Entity(obj='door', color='blue', state='locked'), 1)","a locked blue door far, ahead","a locked light blue toma far, ahead"
+292,phrase,194,"('obj', Entity(obj='door', color='blue', state='locked'), 2)","a locked blue door near, to the left","a locked light blue toma near, to the left"
+293,phrase,195,"('obj', Entity(obj='door', color='blue', state='locked'), 3)","a locked blue door far, to the left","a locked light blue toma far, to the left"
+294,phrase,196,"('obj', Entity(obj='door', color='blue', state='locked'), 4)","a locked blue door near, to the right","a locked light blue toma near, to the right"
+295,phrase,197,"('obj', Entity(obj='door', color='blue', state='locked'), 5)","a locked blue door far, to the right","a locked light blue toma far, to the right"
+296,phrase,198,"('obj', Entity(obj='door', color='purple', state='locked'), 0)","a locked purple door near, ahead","a locked light purple toma near, ahead"
+297,phrase,199,"('obj', Entity(obj='door', color='purple', state='locked'), 1)","a locked purple door far, ahead","a locked light purple toma far, ahead"
+298,phrase,200,"('obj', Entity(obj='door', color='purple', state='locked'), 2)","a locked purple door near, to the left","a locked light purple toma near, to the left"
+299,phrase,201,"('obj', Entity(obj='door', color='purple', state='locked'), 3)","a locked purple door far, to the left","a locked light purple toma far, to the left"
+300,phrase,202,"('obj', Entity(obj='door', color='purple', state='locked'), 4)","a locked purple door near, to the right","a locked light purple toma near, to the right"
+301,phrase,203,"('obj', Entity(obj='door', color='purple', state='locked'), 5)","a locked purple door far, to the right","a locked light purple toma far, to the right"
+302,phrase,204,"('obj', Entity(obj='door', color='yellow', state='locked'), 0)","a locked yellow door near, ahead","a locked olive toma near, ahead"
+303,phrase,205,"('obj', Entity(obj='door', color='yellow', state='locked'), 1)","a locked yellow door far, ahead","a locked olive toma far, ahead"
+304,phrase,206,"('obj', Entity(obj='door', color='yellow', state='locked'), 2)","a locked yellow door near, to the left","a locked olive toma near, to the left"
+305,phrase,207,"('obj', Entity(obj='door', color='yellow', state='locked'), 3)","a locked yellow door far, to the left","a locked olive toma far, to the left"
+306,phrase,208,"('obj', Entity(obj='door', color='yellow', state='locked'), 4)","a locked yellow door near, to the right","a locked olive toma near, to the right"
+307,phrase,209,"('obj', Entity(obj='door', color='yellow', state='locked'), 5)","a locked yellow door far, to the right","a locked olive toma far, to the right"
+308,phrase,210,"('obj', Entity(obj='door', color='grey', state='locked'), 0)","a locked grey door near, ahead","a locked grey green toma near, ahead"
+309,phrase,211,"('obj', Entity(obj='door', color='grey', state='locked'), 1)","a locked grey door far, ahead","a locked grey green toma far, ahead"
+310,phrase,212,"('obj', Entity(obj='door', color='grey', state='locked'), 2)","a locked grey door near, to the left","a locked grey green toma near, to the left"
+311,phrase,213,"('obj', Entity(obj='door', color='grey', state='locked'), 3)","a locked grey door far, to the left","a locked grey green toma far, to the left"
+312,phrase,214,"('obj', Entity(obj='door', color='grey', state='locked'), 4)","a locked grey door near, to the right","a locked grey green toma near, to the right"
+313,phrase,215,"('obj', Entity(obj='door', color='grey', state='locked'), 5)","a locked grey door far, to the right","a locked grey green toma far, to the right"
+314,phrase,216,"('obj', Entity(obj='goal', color='green', state=''), 0)","a green goal square near, ahead","a pale green modi near, ahead"
+315,phrase,217,"('obj', Entity(obj='goal', color='green', state=''), 1)","a green goal square far, ahead","a pale green modi far, ahead"
+316,phrase,218,"('obj', Entity(obj='goal', color='green', state=''), 2)","a green goal square near, to the left","a pale green modi near, to the left"
+317,phrase,219,"('obj', Entity(obj='goal', color='green', state=''), 3)","a green goal square far, to the left","a pale green modi far, to the left"
+318,phrase,220,"('obj', Entity(obj='goal', color='green', state=''), 4)","a green goal square near, to the right","a pale green modi near, to the right"
+319,phrase,221,"('obj', Entity(obj='goal', color='green', state=''), 5)","a green goal square far, to the right","a pale green modi far, to the right"
+320,phrase,222,"('nothing',)",nothing in view,nothing in view
+321,phrase,223,"('carry', None)",carrying nothing,carrying nothing
+322,phrase,224,"('carry', Entity(obj='key', color='red', state=''))",carrying a red key,carrying a magenta dax
+323,phrase,225,"('carry', Entity(obj='key', color='green', state=''))",carrying a green key,carrying a pale green dax
+324,phrase,226,"('carry', Entity(obj='key', color='blue', state=''))",carrying a blue key,carrying a light blue dax
+325,phrase,227,"('carry', Entity(obj='key', color='purple', state=''))",carrying a purple key,carrying a light purple dax
+326,phrase,228,"('carry', Entity(obj='key', color='yellow', state=''))",carrying a yellow key,carrying an olive dax
+327,phrase,229,"('carry', Entity(obj='key', color='grey', state=''))",carrying a grey key,carrying a grey green dax
+328,phrase,230,"('carry', Entity(obj='ball', color='red', state=''))",carrying a red ball,carrying a magenta wug
+329,phrase,231,"('carry', Entity(obj='ball', color='green', state=''))",carrying a green ball,carrying a pale green wug
+330,phrase,232,"('carry', Entity(obj='ball', color='blue', state=''))",carrying a blue ball,carrying a light blue wug
+331,phrase,233,"('carry', Entity(obj='ball', color='purple', state=''))",carrying a purple ball,carrying a light purple wug
+332,phrase,234,"('carry', Entity(obj='ball', color='yellow', state=''))",carrying a yellow ball,carrying an olive wug
+333,phrase,235,"('carry', Entity(obj='ball', color='grey', state=''))",carrying a grey ball,carrying a grey green wug
+334,phrase,236,"('carry', Entity(obj='box', color='red', state=''))",carrying a red box,carrying a magenta blicket
+335,phrase,237,"('carry', Entity(obj='box', color='green', state=''))",carrying a green box,carrying a pale green blicket
+336,phrase,238,"('carry', Entity(obj='box', color='blue', state=''))",carrying a blue box,carrying a light blue blicket
+337,phrase,239,"('carry', Entity(obj='box', color='purple', state=''))",carrying a purple box,carrying a light purple blicket
+338,phrase,240,"('carry', Entity(obj='box', color='yellow', state=''))",carrying a yellow box,carrying an olive blicket
+339,phrase,241,"('carry', Entity(obj='box', color='grey', state=''))",carrying a grey box,carrying a grey green blicket

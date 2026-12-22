@@ -1,0 +1,34 @@
+2026-12-07T05:52:40+00:00 Windows planned=16 parallel=8
+2026-12-07T05:52:40+00:00 A_ppo_s2_D0_N0p3 started2026-12-07T05:52:40+00:00 B_ppo_s2_D0_N0p3 started2026-12-07T05:52:40+00:00 A_ppo_s2_D0_N0p6 started
+2026-12-07T05:52:40+00:00 A_ppo_s2_D3_N0 started2026-12-07T05:52:40+00:00 B_ppo_s2_D3_N0 started
+2026-12-07T05:52:40+00:00 B_ppo_s2_D3_N0p3 started
+
+2026-12-07T05:52:40+00:00 B_ppo_s2_D0_N0p6 started
+2026-12-07T05:52:40+00:00 A_ppo_s2_D3_N0p3 started
+
+
+2026-12-07T05:52:46+00:00 A_ppo_s2_D3_N0p6 started
+2026-12-07T05:52:46+00:00 B_ppo_s2_D3_N0p6 started2026-12-07T05:52:46+00:00 A_ppo_s2_D6_N0 started
+2026-12-07T05:52:46+00:00 B_ppo_s2_D6_N0 started2026-12-07T05:52:46+00:00 A_ppo_s2_D6_N0p3 started
+2026-12-07T05:52:46+00:00 A_ppo_s2_D0_N0p3 failed: RuntimeError('A_ppo_s2_D0_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D0_N0p3.log')2026-12-07T05:52:46+00:00 B_ppo_s2_D6_N0p3 started
+
+
+
+2026-12-07T05:52:46+00:00 A_ppo_s2_D3_N0p3 failed: RuntimeError('A_ppo_s2_D3_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D3_N0p3.log')
+2026-12-07T05:52:46+00:00 B_ppo_s2_D0_N0p6 failed: RuntimeError('B_ppo_s2_D0_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D0_N0p6.log')
+2026-12-07T05:52:46+00:00 B_ppo_s2_D3_N0p3 failed: RuntimeError('B_ppo_s2_D3_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D3_N0p3.log')
+2026-12-07T05:52:46+00:00 B_ppo_s2_D0_N0p3 failed: RuntimeError('B_ppo_s2_D0_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D0_N0p3.log')
+2026-12-07T05:52:46+00:00 A_ppo_s2_D3_N0 failed: RuntimeError('A_ppo_s2_D3_N0 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D3_N0.log')
+2026-12-07T05:52:46+00:00 A_ppo_s2_D6_N0p6 started2026-12-07T05:52:46+00:00 A_ppo_s2_D0_N0p6 failed: RuntimeError('A_ppo_s2_D0_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D0_N0p6.log')
+
+2026-12-07T05:52:46+00:00 B_ppo_s2_D6_N0p6 started2026-12-07T05:52:46+00:00 B_ppo_s2_D3_N0 failed: RuntimeError('B_ppo_s2_D3_N0 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D3_N0.log')
+
+2026-12-07T05:52:49+00:00 B_ppo_s2_D3_N0p6 failed: RuntimeError('B_ppo_s2_D3_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D3_N0p6.log')
+2026-12-07T05:52:49+00:00 A_ppo_s2_D6_N0 failed: RuntimeError('A_ppo_s2_D6_N0 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D6_N0.log')
+2026-12-07T05:52:49+00:00 B_ppo_s2_D6_N0 failed: RuntimeError('B_ppo_s2_D6_N0 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D6_N0.log')
+2026-12-07T05:52:49+00:00 A_ppo_s2_D6_N0p3 failed: RuntimeError('A_ppo_s2_D6_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D6_N0p3.log')
+2026-12-07T05:52:49+00:00 B_ppo_s2_D6_N0p3 failed: RuntimeError('B_ppo_s2_D6_N0p3 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D6_N0p3.log')
+2026-12-07T05:52:49+00:00 A_ppo_s2_D6_N0p6 failed: RuntimeError('A_ppo_s2_D6_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D6_N0p6.log')
+2026-12-07T05:52:49+00:00 A_ppo_s2_D3_N0p6 failed: RuntimeError('A_ppo_s2_D3_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\A_ppo_s2_D3_N0p6.log')
+2026-12-07T05:52:49+00:00 B_ppo_s2_D6_N0p6 failed: RuntimeError('B_ppo_s2_D6_N0p6 exited with 1; see C:\\Users\\11709\\OneDrive\\Desktop\\1016proj\\ppo_seed2_doorcolor_20261207\\runs_ppo_seed2_doorcolor_200w\\B_ppo_s2_D6_N0p6.log')
+2026-12-07T05:52:49+00:00 finished failed=['A_ppo_s2_D0_N0p3', 'A_ppo_s2_D3_N0p3', 'B_ppo_s2_D0_N0p6', 'B_ppo_s2_D3_N0p3', 'B_ppo_s2_D0_N0p3', 'A_ppo_s2_D3_N0', 'A_ppo_s2_D0_N0p6', 'B_ppo_s2_D3_N0', 'B_ppo_s2_D3_N0p6', 'A_ppo_s2_D6_N0', 'B_ppo_s2_D6_N0', 'A_ppo_s2_D6_N0p3', 'B_ppo_s2_D6_N0p3', 'A_ppo_s2_D6_N0p6', 'A_ppo_s2_D3_N0p6', 'B_ppo_s2_D6_N0p6']

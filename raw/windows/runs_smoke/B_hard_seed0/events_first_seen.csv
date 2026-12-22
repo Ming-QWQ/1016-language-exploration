@@ -1,0 +1,51 @@
+event_id,event_key,description,global_step,episode
+2,saw|key|blue,saw a greyish slate-periwinkle small notched asymmetric object,1,0
+4,saw|key|yellow,saw a pale mustard-khaki small notched asymmetric object,1,0
+34,saw|door|yellow|locked,saw a locked pale mustard-khaki tall hinged flat panel,3,0
+39,picked_up|key|blue,picked up the greyish slate-periwinkle small notched asymmetric object,9,0
+57,dropped|key|blue,dropped the greyish slate-periwinkle small notched asymmetric object,16,0
+95,tried_locked|door|yellow,tried to open the locked pale mustard-khaki tall hinged flat panel,101,0
+41,picked_up|key|yellow,picked up the pale mustard-khaki small notched asymmetric object,213,1
+59,dropped|key|yellow,dropped the pale mustard-khaki small notched asymmetric object,218,1
+15,saw|box|purple,saw a dusky plum-taupe hollow lidded angular object,401,2
+13,saw|box|green,saw a dull olive-teal hollow lidded angular object,406,2
+50,picked_up|box|green,picked up the dull olive-teal hollow lidded angular object,462,2
+68,dropped|box|green,dropped the dull olive-teal hollow lidded angular object,472,2
+6,saw|ball|red,saw a muddy rust-mauve smooth rounded featureless object,604,3
+43,picked_up|ball|red,picked up the muddy rust-mauve smooth rounded featureless object,717,3
+61,dropped|ball|red,dropped the muddy rust-mauve smooth rounded featureless object,720,3
+0,saw|key|red,saw a muddy rust-mauve small notched asymmetric object,801,4
+8,saw|ball|blue,saw a greyish slate-periwinkle smooth rounded featureless object,801,4
+37,picked_up|key|red,picked up the muddy rust-mauve small notched asymmetric object,832,4
+55,dropped|key|red,dropped the muddy rust-mauve small notched asymmetric object,834,4
+45,picked_up|ball|blue,picked up the greyish slate-periwinkle smooth rounded featureless object,859,4
+63,dropped|ball|blue,dropped the greyish slate-periwinkle smooth rounded featureless object,863,4
+3,saw|key|purple,saw a dusky plum-taupe small notched asymmetric object,1001,5
+40,picked_up|key|purple,picked up the dusky plum-taupe small notched asymmetric object,1033,5
+58,dropped|key|purple,dropped the dusky plum-taupe small notched asymmetric object,1041,5
+1,saw|key|green,saw a dull olive-teal small notched asymmetric object,1201,6
+38,picked_up|key|green,picked up the dull olive-teal small notched asymmetric object,1262,6
+56,dropped|key|green,dropped the dull olive-teal small notched asymmetric object,1300,6
+11,saw|ball|grey,saw a faded ash-lilac smooth rounded featureless object,1404,7
+9,saw|ball|purple,saw a dusky plum-taupe smooth rounded featureless object,1601,8
+17,saw|box|grey,saw a faded ash-lilac hollow lidded angular object,2201,11
+54,picked_up|box|grey,picked up the faded ash-lilac hollow lidded angular object,2270,11
+72,dropped|box|grey,dropped the faded ash-lilac hollow lidded angular object,2278,11
+5,saw|key|grey,saw a faded ash-lilac small notched asymmetric object,2440,12
+7,saw|ball|green,saw a dull olive-teal smooth rounded featureless object,4601,23
+12,saw|box|red,saw a muddy rust-mauve hollow lidded angular object,5647,28
+14,saw|box|blue,saw a greyish slate-periwinkle hollow lidded angular object,6201,31
+49,picked_up|box|red,picked up the muddy rust-mauve hollow lidded angular object,6529,32
+67,dropped|box|red,dropped the muddy rust-mauve hollow lidded angular object,6530,32
+44,picked_up|ball|green,picked up the dull olive-teal smooth rounded featureless object,6891,34
+62,dropped|ball|green,dropped the dull olive-teal smooth rounded featureless object,6892,34
+46,picked_up|ball|purple,picked up the dusky plum-taupe smooth rounded featureless object,7470,37
+64,dropped|ball|purple,dropped the dusky plum-taupe smooth rounded featureless object,7486,37
+48,picked_up|ball|grey,picked up the faded ash-lilac smooth rounded featureless object,9003,45
+66,dropped|ball|grey,dropped the faded ash-lilac smooth rounded featureless object,9115,45
+52,picked_up|box|purple,picked up the dusky plum-taupe hollow lidded angular object,9974,49
+70,dropped|box|purple,dropped the dusky plum-taupe hollow lidded angular object,9979,49
+51,picked_up|box|blue,picked up the greyish slate-periwinkle hollow lidded angular object,10003,50
+69,dropped|box|blue,dropped the greyish slate-periwinkle hollow lidded angular object,10014,50
+42,picked_up|key|grey,picked up the faded ash-lilac small notched asymmetric object,10802,54
+60,dropped|key|grey,dropped the faded ash-lilac small notched asymmetric object,10991,54

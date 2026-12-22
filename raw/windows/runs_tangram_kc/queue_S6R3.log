@@ -1,0 +1,7 @@
+[queue] 6 runs to do: A_anone_act4_kcS6R3_seed0, B_anone_act4_kcS6R3_seed0, E2_anone_act4_kcS6R3_seed0, A_anone_act4_kcS6R3_seed1, B_anone_act4_kcS6R3_seed1, E2_anone_act4_kcS6R3_seed1
+[queue] 08:32:13 start A_anone_act4_kcS6R3_seed0 pid 3948 (5 left)
+[queue] 08:32:17 start B_anone_act4_kcS6R3_seed0 pid 29808 (4 left)
+[queue] 08:32:20 start E2_anone_act4_kcS6R3_seed0 pid 30872 (3 left)
+[queue] 08:32:23 start A_anone_act4_kcS6R3_seed1 pid 35868 (2 left)
+[queue] 08:32:26 start B_anone_act4_kcS6R3_seed1 pid 36176 (1 left)
+[queue] 08:32:29 start E2_anone_act4_kcS6R3_seed1 pid 37444 (0 left)

@@ -1,0 +1,2 @@
+global_step,sps,pg_loss,v_loss,entropy,approx_kl,clipfrac,lr,beta,int_scale_lang,int_scale_state,mean_r_int,mean_r_ext
+512,274,-0.00031,0.00233,1.38626,3e-05,0.0,0.00025,0.2,0.006361,,0.00216,0.001792

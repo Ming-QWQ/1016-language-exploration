@@ -33,3 +33,5 @@ log_*.txt
 .env
 *.key
 credentials*.json
+# full raw run folders, kept on purpose
+!raw/**

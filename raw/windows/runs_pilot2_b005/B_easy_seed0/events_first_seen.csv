@@ -1,0 +1,58 @@
+event_id,event_key,description,global_step,episode
+4,saw|key|yellow,saw a yellow key,1,0
+2,saw|key|blue,saw a blue key,2,0
+34,saw|door|yellow|locked,saw a locked yellow door,3,0
+41,picked_up|key|yellow,picked up the yellow key,9,0
+59,dropped|key|yellow,dropped the yellow key,16,0
+39,picked_up|key|blue,picked up the blue key,152,0
+57,dropped|key|blue,dropped the blue key,175,0
+95,tried_locked|door|yellow,tried to open the locked yellow door,374,1
+0,saw|key|red,saw a red key,404,2
+11,saw|ball|grey,saw a grey ball,601,3
+48,picked_up|ball|grey,picked up the grey ball,693,3
+66,dropped|ball|grey,dropped the grey ball,756,3
+83,unlocked|door|yellow,unlocked the yellow door,1157,5
+1,saw|key|green,saw a green key,1157,5
+22,saw|door|yellow|open,saw an open yellow door,1157,5
+36,saw|goal|green,saw a green goal square,1157,5
+7,saw|ball|green,saw a green ball,1820,9
+89,closed|door|yellow,closed the yellow door,1821,9
+28,saw|door|yellow|closed,saw a closed yellow door,1821,9
+77,opened|door|yellow,opened the yellow door,1955,9
+8,saw|ball|blue,saw a blue ball,2004,10
+45,picked_up|ball|blue,picked up the blue ball,2085,10
+63,dropped|ball|blue,dropped the blue ball,2093,10
+9,saw|ball|purple,saw a purple ball,2801,14
+46,picked_up|ball|purple,picked up the purple ball,2894,14
+64,dropped|ball|purple,dropped the purple ball,2906,14
+5,saw|key|grey,saw a grey key,3001,15
+42,picked_up|key|grey,picked up the grey key,3734,18
+60,dropped|key|grey,dropped the grey key,3740,18
+14,saw|box|blue,saw a blue box,3801,19
+51,picked_up|box|blue,picked up the blue box,3827,19
+69,dropped|box|blue,dropped the blue box,3833,19
+37,picked_up|key|red,picked up the red key,4297,21
+55,dropped|key|red,dropped the red key,4299,21
+38,picked_up|key|green,picked up the green key,5535,27
+56,dropped|key|green,dropped the green key,5589,27
+15,saw|box|purple,saw a purple box,6001,30
+12,saw|box|red,saw a red box,6427,32
+17,saw|box|grey,saw a grey box,7212,36
+13,saw|box|green,saw a green box,8601,43
+3,saw|key|purple,saw a purple key,9001,45
+40,picked_up|key|purple,picked up the purple key,9049,45
+58,dropped|key|purple,dropped the purple key,9053,45
+52,picked_up|box|purple,picked up the purple box,9403,47
+70,dropped|box|purple,dropped the purple box,9420,47
+6,saw|ball|red,saw a red ball,12343,61
+50,picked_up|box|green,picked up the green box,15003,75
+68,dropped|box|green,dropped the green box,15008,75
+44,picked_up|ball|green,picked up the green ball,16610,83
+62,dropped|ball|green,dropped the green ball,16643,83
+43,picked_up|ball|red,picked up the red ball,19607,98
+61,dropped|ball|red,dropped the red ball,19649,98
+54,picked_up|box|grey,picked up the grey box,23236,116
+72,dropped|box|grey,dropped the grey box,23237,116
+97,reached|goal|green,reached the green goal square,23980,119
+49,picked_up|box|red,picked up the red box,27379,137
+67,dropped|box|red,dropped the red box,27481,137

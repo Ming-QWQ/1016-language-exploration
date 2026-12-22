@@ -1,0 +1,2 @@
+global_step,episode,success,wrong,wrong_picks,length,n_keys,target,ext_return,int_return
+88,0,1,0,0,22,3,2,0.9175,0.01233

@@ -1,0 +1,6 @@
+[batch] 2 runs to do, 2 at a time; configs: A_none
+[batch] start A_none_seed0
+[batch] start A_none_seed1
+[batch] done A_none_seed1 (1/2 finished, 0 failed, 20.2 min)
+[batch] done A_none_seed0 (2/2 finished, 0 failed, 20.2 min)
+[batch] all runs finished

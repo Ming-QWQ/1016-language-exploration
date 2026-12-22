@@ -1,0 +1,8 @@
+Nameability manipulation check (CLIP ViT-B/32 text encoder)
+max possible entropy: colours 2.398, nouns 2.996
+
+easy   colour entropy 0.000  noun entropy 0.028  min cos dist colours 0.182 nouns 0.132 events 0.019  probe colour 1.00 object 0.96
+hard   colour entropy 0.133  noun entropy 1.409  min cos dist colours 0.113 nouns 0.185 events 0.019  probe colour 1.00 object 0.96
+
+PASS: hard words have higher entropy than easy words
+Also check: min cos dist should not be near 0, and probe accuracy should be near 1.0.

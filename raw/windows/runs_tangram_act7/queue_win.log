@@ -1,0 +1,7 @@
+[queue] 30 runs to do: A_a0.0_seed0, B_a0.0_seed0, C_a0.0_seed0, A_a0.0_seed1, B_a0.0_seed1, C_a0.0_seed1, A_a1.0_seed0, B_a1.0_seed0, C_a1.0_seed0, A_a1.0_seed1, B_a1.0_seed1, C_a1.0_seed1, A_a0.5_seed0, B_a0.5_seed0, C_a0.5_seed0, A_a0.5_seed1, B_a0.5_seed1, C_a0.5_seed1, A_a0.25_seed0, B_a0.25_seed0, C_a0.25_seed0, A_a0.25_seed1, B_a0.25_seed1, C_a0.25_seed1, A_a0.75_seed0, B_a0.75_seed0, C_a0.75_seed0, A_a0.75_seed1, B_a0.75_seed1, C_a0.75_seed1
+[queue] 01:31:12 start A_a0.0_seed0 pid 33236 (29 left)
+[queue] 01:31:15 start B_a0.0_seed0 pid 24612 (28 left)
+[queue] 01:31:18 start C_a0.0_seed0 pid 39344 (27 left)
+[queue] 01:31:21 start A_a0.0_seed1 pid 3524 (26 left)
+[queue] 01:43:48 start B_a0.0_seed1 pid 4896 (25 left)
+[queue] 01:43:51 start C_a0.0_seed1 pid 34944 (24 left)

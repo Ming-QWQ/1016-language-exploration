@@ -1,0 +1,89 @@
+2026-12-09T05:58:11+00:00 start attempt=1
+[A_ppo_s3_D3_N0p6] step 26624 eval succ 0.14 wrong 0.23 ret 0.080 | train succ 0.15 len 216 | ent 1.39 kl 0.0000 r_int/step 0.0000 | 182 sps
+[A_ppo_s3_D3_N0p6] step 51200 eval succ 0.20 wrong 0.26 ret 0.114 | train succ 0.13 len 220 | ent 1.35 kl 0.0048 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 75776 eval succ 0.19 wrong 0.24 ret 0.126 | train succ 0.17 len 216 | ent 1.24 kl 0.0134 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 100352 eval succ 0.21 wrong 0.29 ret 0.150 | train succ 0.23 len 210 | ent 1.17 kl 0.0036 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 126976 eval succ 0.20 wrong 0.26 ret 0.124 | train succ 0.30 len 193 | ent 1.25 kl 0.0020 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 151552 eval succ 0.21 wrong 0.29 ret 0.149 | train succ 0.26 len 200 | ent 1.05 kl 0.0071 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 176128 eval succ 0.24 wrong 0.26 ret 0.167 | train succ 0.28 len 199 | ent 1.16 kl 0.0039 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 200704 eval succ 0.19 wrong 0.20 ret 0.127 | train succ 0.26 len 199 | ent 1.03 kl 0.0123 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 225280 eval succ 0.20 wrong 0.24 ret 0.139 | train succ 0.26 len 201 | ent 0.92 kl 0.0028 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 251904 eval succ 0.12 wrong 0.18 ret 0.082 | train succ 0.17 len 216 | ent 0.75 kl 0.0003 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 276480 eval succ 0.09 wrong 0.15 ret 0.072 | train succ 0.09 len 227 | ent 0.74 kl 0.0030 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 301056 eval succ 0.11 wrong 0.12 ret 0.079 | train succ 0.07 len 229 | ent 0.47 kl 0.0017 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 325632 eval succ 0.12 wrong 0.10 ret 0.090 | train succ 0.06 len 233 | ent 0.66 kl 0.0004 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 350208 eval succ 0.13 wrong 0.14 ret 0.106 | train succ 0.07 len 227 | ent 0.77 kl 0.0034 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 376832 eval succ 0.19 wrong 0.22 ret 0.137 | train succ 0.14 len 215 | ent 1.05 kl 0.0045 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 401408 eval succ 0.16 wrong 0.20 ret 0.129 | train succ 0.16 len 215 | ent 0.92 kl 0.0008 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 425984 eval succ 0.18 wrong 0.21 ret 0.130 | train succ 0.14 len 219 | ent 0.80 kl 0.0077 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 450560 eval succ 0.15 wrong 0.25 ret 0.112 | train succ 0.15 len 217 | ent 0.95 kl 0.0052 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 475136 eval succ 0.21 wrong 0.29 ret 0.148 | train succ 0.18 len 210 | ent 1.00 kl 0.0053 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 501760 eval succ 0.25 wrong 0.27 ret 0.164 | train succ 0.27 len 198 | ent 0.94 kl 0.0060 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 526336 eval succ 0.21 wrong 0.40 ret 0.158 | train succ 0.28 len 194 | ent 1.06 kl 0.0047 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 550912 eval succ 0.28 wrong 0.36 ret 0.186 | train succ 0.29 len 191 | ent 1.04 kl 0.0092 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 575488 eval succ 0.31 wrong 0.43 ret 0.230 | train succ 0.29 len 188 | ent 1.02 kl 0.0082 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 600064 eval succ 0.26 wrong 0.41 ret 0.183 | train succ 0.28 len 189 | ent 1.02 kl 0.0060 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 626688 eval succ 0.26 wrong 0.40 ret 0.197 | train succ 0.34 len 182 | ent 1.00 kl 0.0191 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 651264 eval succ 0.33 wrong 0.42 ret 0.226 | train succ 0.37 len 179 | ent 0.93 kl 0.0062 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 675840 eval succ 0.31 wrong 0.49 ret 0.219 | train succ 0.38 len 175 | ent 1.05 kl 0.0033 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 700416 eval succ 0.32 wrong 0.43 ret 0.229 | train succ 0.41 len 174 | ent 0.95 kl 0.0039 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 727040 eval succ 0.30 wrong 0.47 ret 0.234 | train succ 0.43 len 165 | ent 0.94 kl 0.0056 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 751616 eval succ 0.40 wrong 0.47 ret 0.284 | train succ 0.36 len 178 | ent 0.86 kl 0.0065 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 776192 eval succ 0.40 wrong 0.47 ret 0.274 | train succ 0.39 len 178 | ent 0.89 kl 0.0055 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 800768 eval succ 0.39 wrong 0.44 ret 0.283 | train succ 0.43 len 169 | ent 0.95 kl 0.0047 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 825344 eval succ 0.32 wrong 0.53 ret 0.236 | train succ 0.45 len 164 | ent 1.06 kl 0.0054 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 851968 eval succ 0.33 wrong 0.50 ret 0.271 | train succ 0.41 len 166 | ent 0.91 kl 0.0082 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 876544 eval succ 0.43 wrong 0.51 ret 0.318 | train succ 0.46 len 158 | ent 1.02 kl 0.0055 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 901120 eval succ 0.34 wrong 0.47 ret 0.243 | train succ 0.44 len 162 | ent 1.06 kl 0.0061 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 925696 eval succ 0.41 wrong 0.49 ret 0.303 | train succ 0.38 len 172 | ent 1.05 kl 0.0157 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 950272 eval succ 0.40 wrong 0.47 ret 0.284 | train succ 0.47 len 166 | ent 1.05 kl 0.0047 r_int/step 0.0000 | 174 sps
+[A_ppo_s3_D3_N0p6] step 976896 eval succ 0.34 wrong 0.50 ret 0.238 | train succ 0.48 len 156 | ent 1.00 kl 0.0067 r_int/step 0.0000 | 174 sps
+[A_ppo_s3_D3_N0p6] step 1001472 eval succ 0.37 wrong 0.50 ret 0.256 | train succ 0.47 len 160 | ent 1.04 kl 0.0026 r_int/step 0.0000 | 175 sps
+[A_ppo_s3_D3_N0p6] step 1026048 eval succ 0.43 wrong 0.55 ret 0.294 | train succ 0.51 len 148 | ent 0.97 kl 0.0071 r_int/step 0.0000 | 175 sps
+[A_ppo_s3_D3_N0p6] step 1050624 eval succ 0.47 wrong 0.51 ret 0.320 | train succ 0.48 len 154 | ent 0.94 kl 0.0053 r_int/step 0.0000 | 175 sps
+[A_ppo_s3_D3_N0p6] step 1075200 eval succ 0.35 wrong 0.54 ret 0.239 | train succ 0.48 len 160 | ent 0.93 kl 0.0087 r_int/step 0.0000 | 175 sps
+[A_ppo_s3_D3_N0p6] step 1101824 eval succ 0.49 wrong 0.54 ret 0.354 | train succ 0.49 len 155 | ent 0.88 kl 0.0043 r_int/step 0.0000 | 175 sps
+[A_ppo_s3_D3_N0p6] step 1126400 eval succ 0.44 wrong 0.52 ret 0.328 | train succ 0.52 len 151 | ent 0.97 kl 0.0073 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1150976 eval succ 0.44 wrong 0.55 ret 0.301 | train succ 0.43 len 168 | ent 0.90 kl 0.0044 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1175552 eval succ 0.52 wrong 0.48 ret 0.356 | train succ 0.47 len 161 | ent 0.93 kl 0.0050 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1200128 eval succ 0.38 wrong 0.56 ret 0.290 | train succ 0.53 len 158 | ent 0.95 kl 0.0140 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1226752 eval succ 0.40 wrong 0.52 ret 0.295 | train succ 0.49 len 154 | ent 1.02 kl 0.0026 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1251328 eval succ 0.46 wrong 0.52 ret 0.334 | train succ 0.48 len 159 | ent 0.81 kl 0.0045 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1275904 eval succ 0.57 wrong 0.53 ret 0.383 | train succ 0.52 len 154 | ent 0.87 kl 0.0017 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1300480 eval succ 0.46 wrong 0.50 ret 0.364 | train succ 0.56 len 147 | ent 0.88 kl 0.0021 r_int/step 0.0000 | 176 sps
+[A_ppo_s3_D3_N0p6] step 1325056 eval succ 0.44 wrong 0.50 ret 0.329 | train succ 0.49 len 155 | ent 0.71 kl 0.0071 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1351680 eval succ 0.40 wrong 0.55 ret 0.287 | train succ 0.52 len 150 | ent 0.87 kl 0.0067 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1376256 eval succ 0.40 wrong 0.56 ret 0.290 | train succ 0.55 len 136 | ent 0.89 kl 0.0035 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1400832 eval succ 0.39 wrong 0.52 ret 0.290 | train succ 0.47 len 154 | ent 0.86 kl 0.0055 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1425408 eval succ 0.31 wrong 0.49 ret 0.239 | train succ 0.46 len 155 | ent 1.07 kl 0.0039 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1452032 eval succ 0.31 wrong 0.51 ret 0.254 | train succ 0.42 len 166 | ent 0.79 kl 0.0053 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1476608 eval succ 0.43 wrong 0.58 ret 0.301 | train succ 0.47 len 158 | ent 0.86 kl 0.0013 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1501184 eval succ 0.43 wrong 0.55 ret 0.320 | train succ 0.56 len 145 | ent 0.87 kl 0.0024 r_int/step 0.0000 | 177 sps
+[A_ppo_s3_D3_N0p6] step 1525760 eval succ 0.42 wrong 0.53 ret 0.309 | train succ 0.56 len 136 | ent 0.84 kl 0.0037 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1550336 eval succ 0.47 wrong 0.55 ret 0.324 | train succ 0.51 len 147 | ent 0.86 kl 0.0023 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1576960 eval succ 0.47 wrong 0.54 ret 0.330 | train succ 0.55 len 146 | ent 0.88 kl 0.0029 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1601536 eval succ 0.54 wrong 0.60 ret 0.367 | train succ 0.54 len 143 | ent 0.74 kl 0.0025 r_int/step 0.0000 | 178 sps
+2026-12-09T08:29:16+00:00 exit=1073807364 done=False
+2026-12-09T08:29:31+00:00 start attempt=2
+2026-12-09T08:29:31+00:00 exit=3221226091 done=False
+2026-12-09T08:29:46+00:00 start attempt=3
+2026-12-09T08:29:46+00:00 exit=3221226091 done=False
+2026-12-10T06:22:48+00:00 start attempt=1
+[A_ppo_s3_D3_N0p6] resuming from checkpoint at step 1601536
+[A_ppo_s3_D3_N0p6] step 1626112 eval succ 0.49 wrong 0.54 ret 0.370 | train succ 0.59 len 132 | ent 0.88 kl 0.0023 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1650688 eval succ 0.52 wrong 0.57 ret 0.369 | train succ 0.52 len 154 | ent 0.84 kl 0.0073 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1675264 eval succ 0.55 wrong 0.54 ret 0.395 | train succ 0.61 len 133 | ent 0.86 kl 0.0046 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1701888 eval succ 0.51 wrong 0.55 ret 0.368 | train succ 0.51 len 150 | ent 0.84 kl 0.0042 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1726464 eval succ 0.57 wrong 0.56 ret 0.415 | train succ 0.57 len 140 | ent 0.88 kl 0.0010 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1751040 eval succ 0.55 wrong 0.56 ret 0.372 | train succ 0.63 len 126 | ent 0.84 kl 0.0017 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1775616 eval succ 0.62 wrong 0.57 ret 0.427 | train succ 0.64 len 126 | ent 0.77 kl 0.0018 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1800192 eval succ 0.47 wrong 0.61 ret 0.339 | train succ 0.61 len 133 | ent 0.82 kl 0.0033 r_int/step 0.0000 | 178 sps
+[A_ppo_s3_D3_N0p6] step 1826816 eval succ 0.60 wrong 0.55 ret 0.437 | train succ 0.61 len 129 | ent 0.88 kl 0.0002 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 1851392 eval succ 0.57 wrong 0.59 ret 0.416 | train succ 0.68 len 125 | ent 0.80 kl 0.0005 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 1875968 eval succ 0.60 wrong 0.58 ret 0.413 | train succ 0.58 len 131 | ent 0.80 kl 0.0002 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 1900544 eval succ 0.58 wrong 0.64 ret 0.409 | train succ 0.64 len 131 | ent 0.75 kl 0.0003 r_int/step 0.0000 | 179 sps
+[A_ppo_s3_D3_N0p6] step 1925120 eval succ 0.56 wrong 0.62 ret 0.389 | train succ 0.62 len 132 | ent 0.89 kl 0.0001 r_int/step 0.0000 | 180 sps
+[A_ppo_s3_D3_N0p6] step 1951744 eval succ 0.55 wrong 0.60 ret 0.377 | train succ 0.55 len 149 | ent 0.87 kl 0.0002 r_int/step 0.0000 | 180 sps
+[A_ppo_s3_D3_N0p6] step 1976320 eval succ 0.54 wrong 0.62 ret 0.374 | train succ 0.65 len 129 | ent 0.86 kl 0.0001 r_int/step 0.0000 | 180 sps
+[A_ppo_s3_D3_N0p6] step 1998848 eval succ 0.57 wrong 0.63 ret 0.364 | train succ 0.68 len 122 | ent 0.76 kl 0.0000 r_int/step 0.0000 | 180 sps
+2026-12-10T06:57:59+00:00 exit=0 done=True

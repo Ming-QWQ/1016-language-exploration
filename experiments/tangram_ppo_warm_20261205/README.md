@@ -6,7 +6,7 @@
 
 - 从仓库根目录的 [requirements.txt](../../requirements.txt) 安装依赖，使用 Python 3.12。
 - `keyfeas_out/tangram/` 下的钥匙特征和消息向量已随仓库提供，与 [输入文件 SHA-256](input_data_sha256.json) 一致。`ppo-final-20261204` 分支上的消息向量校验值不同，不要混用。
-- 在 `initial_models/<组名>/` 放入第一阶段的 `model_final.pt` 和 `summary.json`。[初始权重清单](initial_weights_manifest.json) 列出每组文件的 SHA-256 和来源设备。权重保存在实验设备上。
+- 在 `initial_models/<组名>/` 放入第一阶段的 `model_final.pt` 和 `summary.json`。[初始权重清单](initial_weights_manifest.json) 列出每组文件的 SHA-256 和来源设备。Windows 训练的权重在 [raw/windows](../../raw)，Mac 训练的权重保存在 Mac 上。
 
 ## 热启动
 

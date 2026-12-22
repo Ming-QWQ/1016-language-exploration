@@ -1,0 +1,72 @@
+"""CLIP text tables for the language agents (B, C, C', D) in the tangram-key task.
+
+Event descriptions (NovelD items for B / D), id order:
+    0..5    "you saw the {name} key"
+    6..11   "you picked up the {name} key"
+Scene phrases (state branch for C / D), id = tangram * 6 + region_dist, then:
+    36      "nothing in view"
+{name} is the modal KiloGram description of each easy tangram (clean names).
+
+    python keyfeas/tangram_lang.py --keys keyfeas_out/tangram/tangram_keys.npz
+writes tangram_lang.npz next to the keys file.
+"""
+from __future__ import annotations
+
+import argparse
+import os
+
+import numpy as np
+
+REGIONS = ["ahead", "to the left", "to the right"]
+DISTANCES = ["near", "far"]
+
+
+def texts(names, rooms=False):
+    ev = [f"you saw the {n} key" for n in names] + [f"you picked up the {n} key" for n in names]
+    ph = [f"the {n} key {DISTANCES[rd % 2]}, {REGIONS[rd // 2]}" for n in names for rd in range(6)]
+    ph.append("nothing in view")
+    if rooms:  # four-rooms layout: distractor balls / boxes (12..23), room entries (24..27); phrases 37.., doors 109..
+        from minigrid.core.constants import IDX_TO_COLOR
+        ev += [f"you saw a {IDX_TO_COLOR[c]} {t}" for t in ("ball", "box") for c in range(6)]
+        ev += [f"you entered the {p} room" for p in ("top-left", "top-right", "bottom-left", "bottom-right")]
+        ph += [f"a {IDX_TO_COLOR[c]} {t} {DISTANCES[rd % 2]}, {REGIONS[rd // 2]}"
+               for t in ("ball", "box") for c in range(6) for rd in range(6)]
+        ph += [f"a door {DISTANCES[rd % 2]}, {REGIONS[rd // 2]}" for rd in range(6)]
+    return ev, ph
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--keys", default="keyfeas_out/tangram/tangram_keys.npz")
+    ap.add_argument("--model", default="ViT-B-32-quickgelu")
+    ap.add_argument("--device", default="auto")
+    ap.add_argument("--fake-clip", action="store_true")
+    ap.add_argument("--rooms", action="store_true", help="add the four-rooms texts, write tangram_rooms_lang.npz")
+    a = ap.parse_args(argv)
+    names = [str(x) for x in np.load(a.keys, allow_pickle=True)["modal"]]
+    ev, ph = texts(names, a.rooms)
+    if a.fake_clip:
+        rng = np.random.default_rng(0)
+        enc = lambda t: (lambda v: v / np.linalg.norm(v, axis=1, keepdims=True))(rng.normal(size=(len(t), 512)))
+    else:
+        import open_clip
+        import torch
+        dev = ("cuda" if torch.cuda.is_available() else "cpu") if a.device == "auto" else a.device
+        m, _, _ = open_clip.create_model_and_transforms(a.model, pretrained="openai")
+        m = m.to(dev).eval()
+        tok = open_clip.get_tokenizer(a.model)
+
+        def enc(t):
+            with torch.no_grad():
+                f = m.encode_text(tok(t).to(dev)).float()
+            return (f / f.norm(dim=-1, keepdim=True)).cpu().numpy()
+    out = os.path.join(os.path.dirname(a.keys), "tangram_rooms_lang.npz" if a.rooms else "tangram_lang.npz")
+    np.savez_compressed(out, event_texts=np.array(ev), phrase_texts=np.array(ph),
+                        event_vecs=enc(ev).astype(np.float32), phrase_vecs=enc(ph).astype(np.float32))
+    print(f"wrote {out}: {len(ev)} events, {len(ph)} phrases")
+    for t in ev[:2] + ph[:2]:
+        print("  ", t)
+
+
+if __name__ == "__main__":
+    main()

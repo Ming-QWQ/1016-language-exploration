@@ -1,0 +1,4 @@
+[queue] 2 runs to do: D_a1.0_act4_seed1, E2_a1.0_act4_seed1
+[queue] 05:01:18 start D_a1.0_act4_seed1 pid 37324 (1 left)
+[queue] 05:01:21 start E2_a1.0_act4_seed1 pid 36872 (0 left)
+[queue] 06:09:09 all done, 0 failed

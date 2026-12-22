@@ -1,0 +1,4 @@
+global_step,distinct_states,distinct_events,distinct_scenes,visit_entropy
+0,0,0,0,-0.0
+10000,246,46,355,2.8246456047177895
+20000,328,50,569,2.9476644536010594

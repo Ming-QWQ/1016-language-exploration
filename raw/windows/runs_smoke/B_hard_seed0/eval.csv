@@ -1,0 +1,4 @@
+global_step,success_rate,mean_return,mean_length,n_episodes
+0,0.0,0.0,200.0,5
+10000,0.0,0.0,200.0,5
+20000,0.0,0.0,200.0,5

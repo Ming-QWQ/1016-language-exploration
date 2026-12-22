@@ -1,0 +1,26 @@
+2026-12-06T07:09:39+00:00 Windows planned=8 parallel=8
+2026-12-06T07:09:39+00:00 A_ppo_s1_D3_N0 phase=1 started2026-12-06T07:09:39+00:00 A_ppo_s1_D3_N0p3 phase=1 started2026-12-06T07:09:39+00:00 A_ppo_s1_D3_N0p6 phase=1 started2026-12-06T07:09:39+00:00 A_ppo_s1_D6_N0p3 phase=1 started
+2026-12-06T07:09:39+00:00 B_ppo_s1_D3_N0 phase=1 started2026-12-06T07:09:39+00:00 B_ppo_s1_D3_N0p3 phase=1 started
+2026-12-06T07:09:39+00:00 B_ppo_s1_D3_N0p6 phase=1 started
+
+
+
+
+2026-12-06T07:09:39+00:00 B_ppo_s1_D6_N0p3 phase=1 started
+2026-12-06T09:54:49+00:00 A_ppo_s1_D3_N0p3 phase=2 started after 1998848 steps
+2026-12-06T09:54:59+00:00 A_ppo_s1_D6_N0p3 phase=2 started after 1998848 steps
+2026-12-06T09:55:04+00:00 A_ppo_s1_D3_N0p6 phase=2 started after 1998848 steps
+2026-12-06T09:56:45+00:00 A_ppo_s1_D3_N0 phase=2 started after 1998848 steps
+2026-12-06T10:00:28+00:00 B_ppo_s1_D3_N0p6 phase=2 started after 1998848 steps
+2026-12-06T10:01:32+00:00 B_ppo_s1_D3_N0p3 phase=2 started after 1998848 steps
+2026-12-06T10:02:25+00:00 B_ppo_s1_D6_N0p3 phase=2 started after 1998848 steps
+2026-12-06T10:04:25+00:00 B_ppo_s1_D3_N0 phase=2 started after 1998848 steps
+2026-12-06T12:36:05+00:00 A_ppo_s1_D3_N0p6 complete at 3997696 steps
+2026-12-06T12:38:35+00:00 A_ppo_s1_D6_N0p3 complete at 3997696 steps
+2026-12-06T12:39:32+00:00 A_ppo_s1_D3_N0 complete at 3997696 steps
+2026-12-06T12:41:11+00:00 A_ppo_s1_D3_N0p3 complete at 3997696 steps
+2026-12-06T12:48:18+00:00 B_ppo_s1_D6_N0p3 complete at 3997696 steps
+2026-12-06T12:48:27+00:00 B_ppo_s1_D3_N0p6 complete at 3997696 steps
+2026-12-06T12:49:08+00:00 B_ppo_s1_D3_N0 complete at 3997696 steps
+2026-12-06T12:49:19+00:00 B_ppo_s1_D3_N0p3 complete at 3997696 steps
+2026-12-06T12:49:19+00:00 finished failed=[]
