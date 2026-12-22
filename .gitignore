@@ -15,6 +15,13 @@ third_party/
 keyfeas_out/
 runs*/
 !results/**
+# small feature files needed to run the code
+!keyfeas_out/
+keyfeas_out/*
+!keyfeas_out/tangram/
+keyfeas_out/tangram/*
+!keyfeas_out/tangram/*.npz
+!experiments/*/keyfeas_out/tangram/*.npz
 # per-step logs (large)
 train_episodes.csv
 *.log
@@ -26,3 +33,5 @@ log_*.txt
 .env
 *.key
 credentials*.json
+# full raw run folders, kept on purpose
+!raw/**

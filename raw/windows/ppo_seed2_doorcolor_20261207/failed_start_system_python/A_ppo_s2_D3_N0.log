@@ -1,0 +1,8 @@
+2026-12-07T05:52:40+00:00 start attempt=1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\11709\OneDrive\Desktop\1016proj\ppo_seed2_doorcolor_20261207\langexp\tangram_ppo.py", line 38, in <module>
+    from minigrid.core.constants import COLOR_NAMES
+ModuleNotFoundError: No module named 'minigrid'
+2026-12-07T05:52:46+00:00 exit=1 done=False

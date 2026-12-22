@@ -1,0 +1,7 @@
+color_id,color_nameability,color_simpson,shape,shape_nameability,shape_simpson,H_color,H_shape,H_total,top_color,top_shape
+s1_yellow,high,0.664292835778379,rf_amp0.08,,,0.042973664,1.3183798,1.3613534,yellow,blob
+s2_red,high,0.734838709677419,rf_amp0.27,,,0.44087592,0.9790617,1.4199376,red,heart
+s1_purple,high,0.672362175976634,rf_amp0.00,,,0.12155037,1.374986,1.4965364,purple,circle
+s2_brown,high,0.715424018212863,rf_amp0.16,,,0.06334391,1.5396975,1.6030414,brown,heart
+s1_red,high,0.696953642384106,rf_amp0.23,,,0.5673005,1.0575085,1.624809,red,heart
+s1_brown,high,0.647559274755927,rf_amp0.19,,,0.05291394,1.5764351,1.629349,brown,heart

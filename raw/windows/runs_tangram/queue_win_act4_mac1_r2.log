@@ -1,0 +1,14 @@
+[queue] 12 runs to do: Cp_a0.0_f0.3_act4_seed0, D_a0.0_f0.3_act4_seed0, E2_a0.0_f0.3_act4_seed0, Cp_a0.0_f0.3_act4_seed1, D_a0.0_f0.3_act4_seed1, E2_a0.0_f0.3_act4_seed1, Cp_a0.0_f0.1_act4_seed0, D_a0.0_f0.1_act4_seed0, E2_a0.0_f0.1_act4_seed0, Cp_a0.0_f0.1_act4_seed1, D_a0.0_f0.1_act4_seed1, E2_a0.0_f0.1_act4_seed1
+[queue] 05:01:47 start Cp_a0.0_f0.3_act4_seed0 pid 28872 (11 left)
+[queue] 05:01:50 start D_a0.0_f0.3_act4_seed0 pid 41328 (10 left)
+[queue] 05:01:54 start E2_a0.0_f0.3_act4_seed0 pid 30544 (9 left)
+[queue] 05:01:57 start Cp_a0.0_f0.3_act4_seed1 pid 39280 (8 left)
+[queue] 05:52:29 start D_a0.0_f0.3_act4_seed1 pid 23040 (7 left)
+[queue] 05:57:16 start E2_a0.0_f0.3_act4_seed1 pid 34188 (6 left)
+[queue] 05:57:39 start Cp_a0.0_f0.1_act4_seed0 pid 33724 (5 left)
+[queue] 05:58:24 start D_a0.0_f0.1_act4_seed0 pid 35476 (4 left)
+[queue] 05:59:28 start E2_a0.0_f0.1_act4_seed0 pid 10504 (3 left)
+[queue] 06:02:14 start Cp_a0.0_f0.1_act4_seed1 pid 41084 (2 left)
+[queue] 06:03:38 start D_a0.0_f0.1_act4_seed1 pid 10276 (1 left)
+[queue] 06:03:41 start E2_a0.0_f0.1_act4_seed1 pid 39416 (0 left)
+[queue] 06:41:33 all done, 0 failed

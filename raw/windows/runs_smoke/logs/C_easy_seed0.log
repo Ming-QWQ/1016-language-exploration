@@ -1,0 +1,3 @@
+[C_easy_seed0] step 10000/20000 eval_success 0.00 states 189 events 39 282 sps, eta 0.6 min
+[C_easy_seed0] step 20000/20000 eval_success 0.00 states 273 events 45 255 sps, eta 0.0 min
+[C_easy_seed0] finished in 1.3 min

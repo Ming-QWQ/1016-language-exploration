@@ -63,6 +63,7 @@ MiniGrid 风格网格世界，钥匙是 KiloGram 七巧板图形（Ji et al. 202
 ```
 langexp/
   tangram.py            七巧板环境 + 全部智能体（当前主程序）
+  tangram_ppo.py        PPO 版本（12 月 4 日的版本，启动脚本为 scripts/round2_ppo.py；后续实验的代码快照在 experiments/）
   tangram_queue.py      多进程排队运行
   tangram_summarize.py  把一个 runs 目录汇总成 summary_all.csv
   tangram_results.py    合并 Windows/Mac 汇总
@@ -74,6 +75,8 @@ keyfeas/
   key_nameability.py, radulescu_check.py, xkcd_counts.py, tangram_timeouts.py
 analysis/
   b_vs_e2.py            B 与 E2 新颖度差异诊断（CLIP 各向异性）
+  policy_fail.py        统计 DQN 最终策略的失败类型
+  pairing_check.py, center_check.py  检查随机投影和去均值后的文本与图像配对
   plot_curves.py        生成 results/figures/ 与 results/windows_runs_summary.csv
 results/                汇总 CSV、eval 曲线、每个 run 的 config.json / summary.json
 ```
@@ -94,9 +97,11 @@ python -m langexp.tangram --agent B --lang keyfeas_out/tangram/tangram_rooms_lan
 python -m langexp.tangram_summarize --runs runs_tangram_complex --out runs_tangram_complex/summary_all.csv
 ```
 
-## 未上传的内容
+## 原始运行文件和未上传的内容
 
-模型权重和 checkpoint（`*.pt`）、完整 runs 目录、每回合训练日志 `train_episodes.csv`、CLIP 向量 `*.npz`、第三方数据（KiloGram、XKCD、Zettersten & Lupyan 颜色数据）都没有放进仓库，留在本地电脑上。
+Windows 上的模型权重、检查点、训练日志和完整 runs 目录在 [raw/windows](raw)（约 350 MB，克隆仓库时会一并下载）。运行所需的 CLIP 向量在 `keyfeas_out/tangram/`，用仓库里的向量训练时可以跳过上面的第 1 步。
+
+第三方数据（KiloGram、XKCD、Zettersten & Lupyan 颜色数据）没有放进仓库。Mac 上训练的权重和日志也不在仓库里。
 
 ## 与 Mu et al. 2022 原始实现的差别
 

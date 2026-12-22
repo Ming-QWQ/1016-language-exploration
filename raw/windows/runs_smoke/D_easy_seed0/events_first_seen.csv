@@ -1,0 +1,45 @@
+event_id,event_key,description,global_step,episode
+2,saw|key|blue,saw a blue key,1,0
+4,saw|key|yellow,saw a yellow key,1,0
+34,saw|door|yellow|locked,saw a locked yellow door,3,0
+39,picked_up|key|blue,picked up the blue key,9,0
+57,dropped|key|blue,dropped the blue key,16,0
+95,tried_locked|door|yellow,tried to open the locked yellow door,101,0
+41,picked_up|key|yellow,picked up the yellow key,333,1
+59,dropped|key|yellow,dropped the yellow key,335,1
+13,saw|box|green,saw a green box,401,2
+15,saw|box|purple,saw a purple box,401,2
+50,picked_up|box|green,picked up the green box,433,2
+68,dropped|box|green,dropped the green box,440,2
+6,saw|ball|red,saw a red ball,604,3
+0,saw|key|red,saw a red key,801,4
+8,saw|ball|blue,saw a blue ball,801,4
+45,picked_up|ball|blue,picked up the blue ball,836,4
+63,dropped|ball|blue,dropped the blue ball,853,4
+3,saw|key|purple,saw a purple key,1001,5
+1,saw|key|green,saw a green key,1201,6
+11,saw|ball|grey,saw a grey ball,1406,7
+48,picked_up|ball|grey,picked up the grey ball,1518,7
+66,dropped|ball|grey,dropped the grey ball,1525,7
+9,saw|ball|purple,saw a purple ball,1601,8
+17,saw|box|grey,saw a grey box,2201,11
+5,saw|key|grey,saw a grey key,2502,12
+7,saw|ball|green,saw a green ball,4617,23
+40,picked_up|key|purple,picked up the purple key,5002,25
+58,dropped|key|purple,dropped the purple key,5007,25
+12,saw|box|red,saw a red box,5601,28
+14,saw|box|blue,saw a blue box,6201,31
+44,picked_up|ball|green,picked up the green ball,6887,34
+62,dropped|ball|green,dropped the green ball,6888,34
+49,picked_up|box|red,picked up the red box,9149,45
+51,picked_up|box|blue,picked up the blue box,9463,47
+38,picked_up|key|green,picked up the green key,9602,48
+56,dropped|key|green,dropped the green key,9701,48
+67,dropped|box|red,dropped the red box,10133,50
+46,picked_up|ball|purple,picked up the purple ball,10382,51
+64,dropped|ball|purple,dropped the purple ball,10390,51
+42,picked_up|key|grey,picked up the grey key,11337,56
+60,dropped|key|grey,dropped the grey key,11385,56
+37,picked_up|key|red,picked up the red key,12048,60
+52,picked_up|box|purple,picked up the purple box,13932,69
+70,dropped|box|purple,dropped the purple box,13933,69

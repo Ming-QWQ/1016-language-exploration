@@ -1,0 +1,37 @@
+[2026/12/01 周二 21:56:54.81] START batch b005 
+[batch] 8 runs to do, 6 at a time; configs: A_none, B_easy, E_none, E2_none
+[batch] start A_none_seed0
+[batch] start B_easy_seed0
+[batch] start E_none_seed0
+[batch] start E2_none_seed0
+[batch] start A_none_seed1
+[batch] start B_easy_seed1
+[batch] done A_none_seed0 (1/8 finished, 0 failed, 23.0 min)
+[batch] start E_none_seed1
+[batch] done A_none_seed1 (2/8 finished, 0 failed, 23.1 min)
+[batch] start E2_none_seed1
+[batch] done E_none_seed0 (3/8 finished, 0 failed, 26.0 min)
+[batch] done E2_none_seed0 (4/8 finished, 0 failed, 26.0 min)
+[batch] done B_easy_seed0 (5/8 finished, 0 failed, 26.5 min)
+[batch] done B_easy_seed1 (6/8 finished, 0 failed, 26.6 min)
+[batch] done E_none_seed1 (7/8 finished, 0 failed, 46.5 min)
+[batch] done E2_none_seed1 (8/8 finished, 0 failed, 46.7 min)
+[batch] all runs finished
+[2026/12/01 周二 22:43:35.46] END batch b005 exit=0 
+[2026/12/01 周二 22:43:35.46] START batch b02 
+[batch] 6 runs to do, 6 at a time; configs: B_easy, E_none, E2_none
+[batch] start B_easy_seed0
+[batch] start E_none_seed0
+[batch] start E2_none_seed0
+[batch] start B_easy_seed1
+[batch] start E_none_seed1
+[batch] start E2_none_seed1
+[batch] done E2_none_seed1 (1/6 finished, 0 failed, 27.0 min)
+[batch] done E2_none_seed0 (2/6 finished, 0 failed, 27.2 min)
+[batch] done E_none_seed1 (3/6 finished, 0 failed, 27.3 min)
+[batch] done E_none_seed0 (4/6 finished, 0 failed, 27.5 min)
+[batch] done B_easy_seed0 (5/6 finished, 0 failed, 27.9 min)
+[batch] done B_easy_seed1 (6/6 finished, 0 failed, 27.9 min)
+[batch] all runs finished
+[2026/12/01 周二 23:11:31.90] END batch b02 exit=0 
+[2026/12/01 周二 23:11:31.90] ALL DONE 

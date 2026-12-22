@@ -1,0 +1,2 @@
+# keep raw run files byte-for-byte
+raw/windows/** -text

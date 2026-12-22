@@ -1,0 +1,10 @@
+event_id,event_key,description,global_step,episode
+4,saw|key|yellow,saw an olive dax,1,0
+2,saw|key|blue,saw a light blue dax,2,0
+34,saw|door|yellow|locked,saw a locked olive toma,3,0
+41,picked_up|key|yellow,picked up the olive dax,9,0
+59,dropped|key|yellow,dropped the olive dax,16,0
+0,saw|key|red,saw a magenta dax,401,2
+11,saw|ball|grey,saw a grey green wug,603,3
+8,saw|ball|blue,saw a light blue wug,2001,10
+9,saw|ball|purple,saw a light purple wug,2801,14

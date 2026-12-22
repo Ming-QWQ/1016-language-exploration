@@ -1,0 +1,47 @@
+event_id,event_key,description,global_step,episode
+2,saw|key|blue,saw a greyish slate-periwinkle small notched asymmetric object,1,0
+4,saw|key|yellow,saw a pale mustard-khaki small notched asymmetric object,1,0
+34,saw|door|yellow|locked,saw a locked pale mustard-khaki tall hinged flat panel,3,0
+39,picked_up|key|blue,picked up the greyish slate-periwinkle small notched asymmetric object,9,0
+57,dropped|key|blue,dropped the greyish slate-periwinkle small notched asymmetric object,16,0
+95,tried_locked|door|yellow,tried to open the locked pale mustard-khaki tall hinged flat panel,101,0
+41,picked_up|key|yellow,picked up the pale mustard-khaki small notched asymmetric object,333,1
+59,dropped|key|yellow,dropped the pale mustard-khaki small notched asymmetric object,335,1
+13,saw|box|green,saw a dull olive-teal hollow lidded angular object,401,2
+15,saw|box|purple,saw a dusky plum-taupe hollow lidded angular object,401,2
+50,picked_up|box|green,picked up the dull olive-teal hollow lidded angular object,433,2
+68,dropped|box|green,dropped the dull olive-teal hollow lidded angular object,440,2
+6,saw|ball|red,saw a muddy rust-mauve smooth rounded featureless object,604,3
+0,saw|key|red,saw a muddy rust-mauve small notched asymmetric object,801,4
+8,saw|ball|blue,saw a greyish slate-periwinkle smooth rounded featureless object,801,4
+45,picked_up|ball|blue,picked up the greyish slate-periwinkle smooth rounded featureless object,836,4
+63,dropped|ball|blue,dropped the greyish slate-periwinkle smooth rounded featureless object,853,4
+3,saw|key|purple,saw a dusky plum-taupe small notched asymmetric object,1001,5
+1,saw|key|green,saw a dull olive-teal small notched asymmetric object,1201,6
+11,saw|ball|grey,saw a faded ash-lilac smooth rounded featureless object,1406,7
+48,picked_up|ball|grey,picked up the faded ash-lilac smooth rounded featureless object,1518,7
+66,dropped|ball|grey,dropped the faded ash-lilac smooth rounded featureless object,1525,7
+9,saw|ball|purple,saw a dusky plum-taupe smooth rounded featureless object,1601,8
+17,saw|box|grey,saw a faded ash-lilac hollow lidded angular object,2201,11
+5,saw|key|grey,saw a faded ash-lilac small notched asymmetric object,2440,12
+7,saw|ball|green,saw a dull olive-teal smooth rounded featureless object,4601,23
+37,picked_up|key|red,picked up the muddy rust-mauve small notched asymmetric object,4670,23
+40,picked_up|key|purple,picked up the dusky plum-taupe small notched asymmetric object,5061,25
+12,saw|box|red,saw a muddy rust-mauve hollow lidded angular object,5647,28
+14,saw|box|blue,saw a greyish slate-periwinkle hollow lidded angular object,6201,31
+38,picked_up|key|green,picked up the dull olive-teal small notched asymmetric object,9726,48
+56,dropped|key|green,dropped the dull olive-teal small notched asymmetric object,9906,49
+51,picked_up|box|blue,picked up the greyish slate-periwinkle hollow lidded angular object,10499,52
+42,picked_up|key|grey,picked up the faded ash-lilac small notched asymmetric object,10802,54
+60,dropped|key|grey,dropped the faded ash-lilac small notched asymmetric object,10811,54
+83,unlocked|door|yellow,unlocked the pale mustard-khaki tall hinged flat panel,13585,67
+22,saw|door|yellow|open,saw an open pale mustard-khaki tall hinged flat panel,13585,67
+36,saw|goal|green,saw a dull olive-teal flat luminous floor patch,13585,67
+89,closed|door|yellow,closed the pale mustard-khaki tall hinged flat panel,13586,67
+28,saw|door|yellow|closed,saw a closed pale mustard-khaki tall hinged flat panel,13586,67
+77,opened|door|yellow,opened the pale mustard-khaki tall hinged flat panel,13587,67
+52,picked_up|box|purple,picked up the dusky plum-taupe hollow lidded angular object,14002,70
+70,dropped|box|purple,dropped the dusky plum-taupe hollow lidded angular object,15906,79
+46,picked_up|ball|purple,picked up the dusky plum-taupe smooth rounded featureless object,17601,88
+49,picked_up|box|red,picked up the muddy rust-mauve hollow lidded angular object,18890,94
+67,dropped|box|red,dropped the muddy rust-mauve hollow lidded angular object,18933,94

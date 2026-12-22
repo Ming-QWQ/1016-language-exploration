@@ -1,0 +1,14 @@
+[A_a0.0_f0.3_seed0] step 10000 success 0.18 wrong 0.38 189 sps
+[A_a0.0_f0.3_seed0] step 20000 success 0.06 wrong 0.04 136 sps
+[A_a0.0_f0.3_seed0] step 30000 success 0.04 wrong 0.14 127 sps
+[A_a0.0_f0.3_seed0] step 40000 success 0.14 wrong 0.08 123 sps
+[A_a0.0_f0.3_seed0] step 50000 success 0.08 wrong 0.08 120 sps
+[A_a0.0_f0.3_seed0] step 60000 success 0.04 wrong 0.06 117 sps
+[A_a0.0_f0.3_seed0] step 70000 success 0.14 wrong 0.06 115 sps
+[A_a0.0_f0.3_seed0] step 80000 success 0.24 wrong 0.06 114 sps
+[A_a0.0_f0.3_seed0] step 90000 success 0.12 wrong 0.04 112 sps
+[A_a0.0_f0.3_seed0] step 100000 success 0.14 wrong 0.04 110 sps
+[A_a0.0_f0.3_seed0] step 110000 success 0.14 wrong 0.08 109 sps
+[A_a0.0_f0.3_seed0] step 120000 success 0.24 wrong 0.22 108 sps
+[A_a0.0_f0.3_seed0] step 130000 success 0.14 wrong 0.14 107 sps
+[A_a0.0_f0.3_seed0] step 140000 success 0.24 wrong 0.14 106 sps
